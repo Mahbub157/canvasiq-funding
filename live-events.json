@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T16:41:16.148302+00:00",
+  "updated": "2026-11-30T20:45:45.732665+00:00",
   "count": 120,
   "verifiedCount": 120,
   "policy": "verified-only · persistent",
@@ -10,42 +10,10 @@
     "Grants.gov: 80",
     "Codeforces: 4",
     "Curated: 10",
-    "RSS: 9",
+    "RSS: 11",
     "Search: 0"
   ],
   "opportunities": [
-    {
-      "title": "SafeSpace Hacks",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "SafeSpace",
-      "amt": "$280 in prizes",
-      "deadline": "2026-11-22",
-      "elig": "Open — see official listing",
-      "link": "https://safespace-hacks.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/602/787/datas/medium_square.png",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-10-27",
-      "liveAPI": true
-    },
-    {
-      "title": "Codeforces Round 1137 (Div. 2)",
-      "type": "Competition",
-      "country": "Global",
-      "org": "Codeforces",
-      "amt": "Rating + recognition",
-      "deadline": "2026-11-22",
-      "elig": "Open — see official listing",
-      "link": "https://codeforces.com/contest/2289",
-      "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
-      "img": "",
-      "source": "codeforces",
-      "verified": true,
-      "checkedAt": "2026-11-18",
-      "liveAPI": true
-    },
     {
       "title": "Taskforge",
       "type": "Hackathon",
@@ -415,6 +383,22 @@
       "liveAPI": true
     },
     {
+      "title": "The Dawn of Superintelligence | Kaya AI Grand Challenge",
+      "type": "Hackathon",
+      "country": "Global",
+      "org": "Kaya AI",
+      "amt": "$3,000 in prizes",
+      "deadline": "2026-12-06",
+      "elig": "Open — see official listing",
+      "link": "https://kaya-ai-grand-challenge.devpost.com/",
+      "desc": "Global hackathon open worldwide.",
+      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/796/876/datas/medium_square.png",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-11-30",
+      "liveAPI": true
+    },
+    {
       "title": "2026-2027 Fall ESE Senior Design",
       "type": "Hackathon",
       "country": "Global",
@@ -511,6 +495,22 @@
       "liveAPI": true
     },
     {
+      "title": "SafeSpace Hacks - Judges Needed",
+      "type": "Hackathon",
+      "country": "Global",
+      "org": "SafeSpace",
+      "amt": "$280 in prizes",
+      "deadline": "2026-12-09",
+      "elig": "Open — see official listing",
+      "link": "https://safespace-hacks.devpost.com/",
+      "desc": "Global hackathon open worldwide.",
+      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/602/787/datas/medium_square.png",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-11-30",
+      "liveAPI": true
+    },
+    {
       "title": "Peninsula Innovation Hackathon",
       "type": "Hackathon",
       "country": "Global",
@@ -588,6 +588,22 @@
       "source": "devpost",
       "verified": true,
       "checkedAt": "2026-11-17",
+      "liveAPI": true
+    },
+    {
+      "title": "STEM For Tomorrow",
+      "type": "Hackathon",
+      "country": "Global",
+      "org": "GlobalInnovationLeague",
+      "amt": "Open prizes",
+      "deadline": "2026-12-12",
+      "elig": "Open — see official listing",
+      "link": "https://stem-for-tomorrow.devpost.com/",
+      "desc": "Global hackathon open worldwide.",
+      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/016/115/datas/medium_square.png",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-11-30",
       "liveAPI": true
     },
     {
@@ -684,6 +700,22 @@
       "source": "devpost",
       "verified": true,
       "checkedAt": "2026-11-25",
+      "liveAPI": true
+    },
+    {
+      "title": "Innovate for Impact",
+      "type": "Hackathon",
+      "country": "Global",
+      "org": "GlobalInnovationLeague",
+      "amt": "Open prizes",
+      "deadline": "2026-12-18",
+      "elig": "Open — see official listing",
+      "link": "https://innovate-for-impact-32265.devpost.com/",
+      "desc": "Global hackathon open worldwide.",
+      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/023/499/datas/medium_square.png",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-11-30",
       "liveAPI": true
     },
     {
@@ -1900,38 +1932,6 @@
       "source": "devpost",
       "verified": true,
       "checkedAt": "2026-11-28",
-      "liveAPI": true
-    },
-    {
-      "title": "Build Day 2",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "Durham College",
-      "amt": "$1,000 in prizes",
-      "deadline": null,
-      "elig": "Open — see official listing",
-      "link": "https://build-day.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/973/711/datas/medium_square.png",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-11-28",
-      "liveAPI": true
-    },
-    {
-      "title": "CamHack 2026",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "CUCaTS",
-      "amt": "$2,400 in prizes",
-      "deadline": null,
-      "elig": "Open — see official listing",
-      "link": "https://camhack-2026.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/031/641/datas/medium_square.png",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-11-29",
       "liveAPI": true
     }
   ]
