@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T09:45:38.083288+00:00",
+  "updated": "2026-12-04T16:37:23.438717+00:00",
   "count": 120,
   "verifiedCount": 120,
   "policy": "verified-only · persistent",
@@ -10,7 +10,7 @@
     "Grants.gov: 80",
     "Codeforces: 4",
     "Curated: 10",
-    "RSS: 12",
+    "RSS: 11",
     "Search: 0"
   ],
   "opportunities": [
@@ -924,6 +924,22 @@
       "source": "grantsgov",
       "verified": true,
       "checkedAt": "2026-12-03",
+      "liveAPI": true
+    },
+    {
+      "title": "Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence",
+      "type": "Grant",
+      "country": "United States",
+      "org": "Environmental Protection Agency",
+      "amt": "Federal grant",
+      "deadline": "2027-02-03",
+      "elig": "Open — see official listing",
+      "link": "https://www.grants.gov/search-results-detail/364346",
+      "desc": "US federal grant from EPA. Opportunity #EPA-OA-OASES-26-13.",
+      "img": "",
+      "source": "grantsgov",
+      "verified": true,
+      "checkedAt": "2026-12-04",
       "liveAPI": true
     },
     {
@@ -1916,22 +1932,6 @@
       "source": "devpost",
       "verified": true,
       "checkedAt": "2026-11-08",
-      "liveAPI": true
-    },
-    {
-      "title": "Amherst Flashpoint AI Hackathon 2026",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "Flashpoint AI",
-      "amt": "$4,000 in prizes",
-      "deadline": null,
-      "elig": "Open — see official listing",
-      "link": "https://amherst-flashpoint-hackathon.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-03",
       "liveAPI": true
     }
   ]
