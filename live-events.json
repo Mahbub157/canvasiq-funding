@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T16:46:45.874346+00:00",
+  "updated": "2026-12-06T16:46:32.725906+00:00",
   "count": 120,
   "verifiedCount": 120,
   "policy": "verified-only · persistent",
@@ -8,7 +8,7 @@
     "Challenge.gov: 0",
     "HeroX: 0",
     "Grants.gov: 80",
-    "Codeforces: 3",
+    "Codeforces: 5",
     "Curated: 10",
     "RSS: 10",
     "Search: 0"
@@ -575,6 +575,22 @@
       "liveAPI": true
     },
     {
+      "title": "Codeforces Round (Div. 3)",
+      "type": "Competition",
+      "country": "Global",
+      "org": "Codeforces",
+      "amt": "Rating + recognition",
+      "deadline": "2026-12-11",
+      "elig": "Open — see official listing",
+      "link": "https://codeforces.com/contest/2295",
+      "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
+      "img": "",
+      "source": "codeforces",
+      "verified": true,
+      "checkedAt": "2026-12-06",
+      "liveAPI": true
+    },
+    {
       "title": "STEM For Tomorrow",
       "type": "Hackathon",
       "country": "Global",
@@ -604,6 +620,22 @@
       "source": "devpost",
       "verified": true,
       "checkedAt": "2026-11-25",
+      "liveAPI": true
+    },
+    {
+      "title": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "type": "Competition",
+      "country": "Global",
+      "org": "Codeforces",
+      "amt": "Rating + recognition",
+      "deadline": "2026-12-13",
+      "elig": "Open — see official listing",
+      "link": "https://codeforces.com/contest/2296",
+      "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
+      "img": "",
+      "source": "codeforces",
+      "verified": true,
+      "checkedAt": "2026-12-06",
       "liveAPI": true
     },
     {
@@ -1900,38 +1932,6 @@
       "source": "devpost",
       "verified": true,
       "checkedAt": "2026-11-08",
-      "liveAPI": true
-    },
-    {
-      "title": "HackTrent 2026",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "HackTrent",
-      "amt": "Open prizes",
-      "deadline": null,
-      "elig": "Open — see official listing",
-      "link": "https://hacktrent-2026-31951.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/760/612/datas/medium_square.png",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-11-08",
-      "liveAPI": true
-    },
-    {
-      "title": "Dev Winter of Creativity",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "Hackspire AI",
-      "amt": "Open prizes",
-      "deadline": null,
-      "elig": "Open — see official listing",
-      "link": "https://devwoc.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/064/459/datas/medium_square.png",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-05",
       "liveAPI": true
     }
   ]
