@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T16:46:32.725906+00:00",
+  "updated": "2026-12-07T21:20:38.225726+00:00",
   "count": 120,
   "verifiedCount": 120,
   "policy": "verified-only · persistent",
@@ -14,22 +14,6 @@
     "Search: 0"
   ],
   "opportunities": [
-    {
-      "title": "STEM2Connect AI Hackathon",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "STEM2Connect",
-      "amt": "Open prizes",
-      "deadline": "2026-11-29",
-      "elig": "Open — see official listing",
-      "link": "https://stem2connect-online-hackathon.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/600/935/datas/medium_square.png",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-11-29",
-      "liveAPI": true
-    },
     {
       "title": "CSC Winter Sparkathon",
       "type": "Hackathon",
@@ -1932,6 +1916,22 @@
       "source": "devpost",
       "verified": true,
       "checkedAt": "2026-11-08",
+      "liveAPI": true
+    },
+    {
+      "title": "Dev Winter of Creativity",
+      "type": "Hackathon",
+      "country": "Global",
+      "org": "Hackspire AI",
+      "amt": "Open prizes",
+      "deadline": null,
+      "elig": "Open — see official listing",
+      "link": "https://devwoc.devpost.com/",
+      "desc": "Global hackathon open worldwide.",
+      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/064/459/datas/medium_square.png",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-07",
       "liveAPI": true
     }
   ]
