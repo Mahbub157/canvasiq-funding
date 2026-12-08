@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:20:38.225726+00:00",
+  "updated": "2026-12-08T19:59:05.145241+00:00",
   "count": 120,
   "verifiedCount": 120,
   "policy": "verified-only · persistent",
@@ -8,28 +8,12 @@
     "Challenge.gov: 0",
     "HeroX: 0",
     "Grants.gov: 80",
-    "Codeforces: 5",
+    "Codeforces: 4",
     "Curated: 10",
     "RSS: 10",
     "Search: 0"
   ],
   "opportunities": [
-    {
-      "title": "CSC Winter Sparkathon",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "The Webb Schools CSC",
-      "amt": "$100 in prizes",
-      "deadline": "2026-11-30",
-      "elig": "Open — see official listing",
-      "link": "https://csc-winter-sparkathon.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/557/957/datas/medium_square.png",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-10-29",
-      "liveAPI": true
-    },
     {
       "title": "Dairy Business Innovation Initiatives Program (DBI) Fiscal Year 2026",
       "type": "Grant",
@@ -668,6 +652,38 @@
       "source": "devpost",
       "verified": true,
       "checkedAt": "2026-11-25",
+      "liveAPI": true
+    },
+    {
+      "title": "Codeforces Round (Div. 2)",
+      "type": "Competition",
+      "country": "Global",
+      "org": "Codeforces",
+      "amt": "Rating + recognition",
+      "deadline": "2026-12-15",
+      "elig": "Open — see official listing",
+      "link": "https://codeforces.com/contest/2297",
+      "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
+      "img": "",
+      "source": "codeforces",
+      "verified": true,
+      "checkedAt": "2026-12-08",
+      "liveAPI": true
+    },
+    {
+      "title": "UGREEN Hackathon 2026 on AI NAS",
+      "type": "Hackathon",
+      "country": "Global",
+      "org": "UGREEN",
+      "amt": "$46,000 in prizes",
+      "deadline": "2026-12-16",
+      "elig": "Open — see official listing",
+      "link": "https://ugreenhackathon.devpost.com/",
+      "desc": "Global hackathon open worldwide.",
+      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/624/690/datas/medium_square.png",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-08",
       "liveAPI": true
     },
     {
@@ -1916,22 +1932,6 @@
       "source": "devpost",
       "verified": true,
       "checkedAt": "2026-11-08",
-      "liveAPI": true
-    },
-    {
-      "title": "Dev Winter of Creativity",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "Hackspire AI",
-      "amt": "Open prizes",
-      "deadline": null,
-      "elig": "Open — see official listing",
-      "link": "https://devwoc.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/064/459/datas/medium_square.png",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-07",
       "liveAPI": true
     }
   ]
