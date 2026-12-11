@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T23:01:36.172510+00:00",
+  "updated": "2026-12-11T01:01:25.259827+00:00",
   "count": 120,
   "verifiedCount": 120,
   "policy": "verified-only · persistent",
@@ -10,58 +10,10 @@
     "Grants.gov: 80",
     "Codeforces: 4",
     "Curated: 10",
-    "RSS: 11",
+    "RSS: 13",
     "Search: 0"
   ],
   "opportunities": [
-    {
-      "title": "ML Empowerment Build Challenge 4.0",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "ML Empowerment Foundation",
-      "amt": "Open prizes",
-      "deadline": "2026-12-02",
-      "elig": "Open — see official listing",
-      "link": "https://ml-build-challenge-4.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/767/299/datas/medium_square.png",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-11-01",
-      "liveAPI": true
-    },
-    {
-      "title": "2027 Small Business Development Centers CORE",
-      "type": "Grant",
-      "country": "United States",
-      "org": "Small Business Administration",
-      "amt": "Federal grant",
-      "deadline": "2026-12-03",
-      "elig": "Open — see official listing",
-      "link": "https://www.grants.gov/search-results-detail/364137",
-      "desc": "US federal grant from SBA. Opportunity #SB-OEDSB-26-002.",
-      "img": "",
-      "source": "grantsgov",
-      "verified": true,
-      "checkedAt": "2026-10-22",
-      "liveAPI": true
-    },
-    {
-      "title": "Fanshawe Hacks",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "club",
-      "amt": "Open prizes",
-      "deadline": "2026-12-03",
-      "elig": "Open — see official listing",
-      "link": "https://fanshawe-hacks.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/004/046/datas/medium_square.png",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-11-26",
-      "liveAPI": true
-    },
     {
       "title": "Kiroween 2026",
       "type": "Hackathon",
@@ -572,6 +524,22 @@
       "source": "devpost",
       "verified": true,
       "checkedAt": "2026-12-08",
+      "liveAPI": true
+    },
+    {
+      "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
+      "type": "Hackathon",
+      "country": "Global",
+      "org": "ML Empowerment Foundation",
+      "amt": "Open prizes",
+      "deadline": "2026-12-16",
+      "elig": "Open — see official listing",
+      "link": "https://ml-build-challenge-4.devpost.com/",
+      "desc": "Global hackathon open worldwide.",
+      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/767/299/datas/medium_square.png",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-11",
       "liveAPI": true
     },
     {
@@ -1932,6 +1900,38 @@
       "source": "devpost",
       "verified": true,
       "checkedAt": "2026-12-09",
+      "liveAPI": true
+    },
+    {
+      "title": "Meltdown Hacks",
+      "type": "Hackathon",
+      "country": "Global",
+      "org": "Markham Hackers",
+      "amt": "Open prizes",
+      "deadline": null,
+      "elig": "Open — see official listing",
+      "link": "https://meltdown-hacks.devpost.com/",
+      "desc": "Global hackathon open worldwide.",
+      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/118/148/datas/medium_square.jpg",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-11",
+      "liveAPI": true
+    },
+    {
+      "title": "Arioron Think 2026",
+      "type": "Hackathon",
+      "country": "Global",
+      "org": "Arioron",
+      "amt": "Open prizes",
+      "deadline": null,
+      "elig": "Open — see official listing",
+      "link": "https://arioron-think-2026.devpost.com/",
+      "desc": "Global hackathon open worldwide.",
+      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/828/797/datas/medium_square.png",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-11",
       "liveAPI": true
     }
   ]
