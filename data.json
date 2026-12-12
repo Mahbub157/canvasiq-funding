@@ -1,22 +1,23 @@
 {
-  "lastUpdated": "2026-12-12T01:06:08.125225+00:00",
+  "lastUpdated": "2026-12-12T23:38:58.287198+00:00",
   "totalFound": 159,
   "opportunities": [
     {
-      "id": 360303,
-      "name": "Creators AI Winter Challenge",
+      "id": 151144,
+      "name": "UGREEN Hackathon 2026 on AI NAS",
       "desc": "Global hackathon open worldwide.",
-      "prize": "Open prizes",
-      "deadline": "2026-12-12",
-      "deadlineLabel": "2026-12-12",
+      "prize": "$46,000 in prizes",
+      "deadline": "2026-12-13",
+      "deadlineLabel": "2026-12-13",
       "type": "hackathon",
       "loc": [
         "global"
       ],
       "sector": [
-        "ai"
+        "ai",
+        "climate"
       ],
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "url": "https://ugreenhackathon.devpost.com/",
       "country": "Global",
       "addedDate": "2026-12-12",
       "source": "devpost",
@@ -184,28 +185,6 @@
         "general"
       ],
       "url": "https://ml-build-challenge-4.devpost.com/",
-      "country": "Global",
-      "addedDate": "2026-12-12",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-12"
-    },
-    {
-      "id": 151144,
-      "name": "UGREEN Hackathon 2026 on AI NAS",
-      "desc": "Global hackathon open worldwide.",
-      "prize": "$46,000 in prizes",
-      "deadline": "2026-12-16",
-      "deadlineLabel": "2026-12-16",
-      "type": "hackathon",
-      "loc": [
-        "global"
-      ],
-      "sector": [
-        "ai",
-        "climate"
-      ],
-      "url": "https://ugreenhackathon.devpost.com/",
       "country": "Global",
       "addedDate": "2026-12-12",
       "source": "devpost",
@@ -528,6 +507,27 @@
       "checkedAt": "2026-12-12"
     },
     {
+      "id": 72269,
+      "name": "L’Oréal Paris Women for Worth Awards 2027",
+      "desc": "Deadline: December 31, 2026 Applications are open for the L’Oréal Paris Women for Worth Awards 2027. The awards bring L’Oréal Paris commitment to women’s self-worth to life by recognising and supporting women and men who lead non-profit organisations or initiatives that empower women, elevate their role in society and drive lasting social progress. They recognise leaders [...]",
+      "prize": "See listing",
+      "deadline": "2026-12-31",
+      "deadlineLabel": "2026-12-31",
+      "type": "prize",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "women"
+      ],
+      "url": "https://opportunitydesk.org/2026/12/12/loreal-paris-women-for-worth-awards-2027/",
+      "country": "Global",
+      "addedDate": "2026-12-12",
+      "source": "rss",
+      "verified": false,
+      "checkedAt": "2026-12-12"
+    },
+    {
       "id": 231548,
       "name": "United Nations OHCHR Third Youth Human Rights Challenge 2026",
       "desc": "Deadline: December 31, 2026 Applications are open for the United Nations OHCHR Third Youth Human Rights Challenge 2026. In commemoration of the 2026 World Day for the Prevention of and Healing from Child Sexual Exploitation, Abuse and Violence, the Special Rapporteur on the sale, sexual exploitation and sexual abuse of children is launching the 3rd [...]",
@@ -672,6 +672,48 @@
       "addedDate": "2026-12-12",
       "source": "grantsgov",
       "verified": true,
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": 54809,
+      "name": "United Nations Convention to Combat Desertification (UNCCD) Land Hero 2027-2028 ($1,000 grant)",
+      "desc": "Deadline: January 15, 2027 Applications are open for the UNCCD Land Hero 2027-2028. Are you a young person or part of a youth organization working to restore land, build resilience to drought or make land use more sustainable in your community? The United Nations Convention to Combat Desertification (UNCCD) is seeking its third cohort of [...]",
+      "prize": "$1,000",
+      "deadline": "2027-01-15",
+      "deadlineLabel": "2027-01-15",
+      "type": "grant",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "climate"
+      ],
+      "url": "https://opportunitydesk.org/2026/12/12/unccd-land-hero-2027-2028/",
+      "country": "Global",
+      "addedDate": "2026-12-12",
+      "source": "rss",
+      "verified": false,
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": 131296,
+      "name": "FCDO Senior Research Fellowships 2027",
+      "desc": "Deadline: January 18, 2027 Applications are open for the FCDO Senior Research Fellowships 2027. On behalf of the Foreign, Commonwealth & Development Office (FCDO), the Global Research and Technology Development (GRTD) Research Commissioning Centre (RCC) invites applicants to submit their applications for two Senior Research Fellowships at the FCDO in the fields of (1) Hybrid [...]",
+      "prize": "See listing",
+      "deadline": "2027-01-18",
+      "deadlineLabel": "2027-01-18",
+      "type": "fellowship",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "general"
+      ],
+      "url": "https://opportunitydesk.org/2026/12/12/fcdo-senior-research-fellowships-2027/",
+      "country": "Global",
+      "addedDate": "2026-12-12",
+      "source": "rss",
+      "verified": false,
       "checkedAt": "2026-12-12"
     },
     {
@@ -1751,90 +1793,6 @@
       "source": "manual"
     },
     {
-      "id": 116988,
-      "name": "AI for the next billion",
-      "desc": "Global hackathon open worldwide.",
-      "prize": "Open prizes",
-      "deadline": "rolling",
-      "deadlineLabel": "Rolling / Open",
-      "type": "hackathon",
-      "loc": [
-        "global"
-      ],
-      "sector": [
-        "general"
-      ],
-      "url": "https://ai-for-the-next-billion.devpost.com/",
-      "country": "Global",
-      "addedDate": "2026-12-12",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-12"
-    },
-    {
-      "id": 786334,
-      "name": "Relate by Neo4j Hackathon",
-      "desc": "Global hackathon open worldwide.",
-      "prize": "Open prizes",
-      "deadline": "rolling",
-      "deadlineLabel": "Rolling / Open",
-      "type": "hackathon",
-      "loc": [
-        "global"
-      ],
-      "sector": [
-        "general"
-      ],
-      "url": "https://relate.devpost.com/",
-      "country": "Global",
-      "addedDate": "2026-12-12",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-12"
-    },
-    {
-      "id": 502827,
-      "name": "Westlake_Chaparrals_Hack",
-      "desc": "Global hackathon open worldwide.",
-      "prize": "Open prizes",
-      "deadline": "rolling",
-      "deadlineLabel": "Rolling / Open",
-      "type": "hackathon",
-      "loc": [
-        "global"
-      ],
-      "sector": [
-        "general"
-      ],
-      "url": "https://chaparrals.devpost.com/",
-      "country": "Global",
-      "addedDate": "2026-12-12",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-12"
-    },
-    {
-      "id": 889587,
-      "name": "Dev Winter of Creativity",
-      "desc": "Global hackathon open worldwide.",
-      "prize": "Open prizes",
-      "deadline": "rolling",
-      "deadlineLabel": "Rolling / Open",
-      "type": "hackathon",
-      "loc": [
-        "global"
-      ],
-      "sector": [
-        "general"
-      ],
-      "url": "https://devwoc.devpost.com/",
-      "country": "Global",
-      "addedDate": "2026-12-12",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-12"
-    },
-    {
       "id": 352311,
       "name": "BUILD 4 ALL",
       "desc": "Global hackathon open worldwide.",
@@ -1856,6 +1814,27 @@
       "checkedAt": "2026-12-12"
     },
     {
+      "id": 463400,
+      "name": "Global AI and Robotics Hackathon 2026",
+      "desc": "Global hackathon open worldwide.",
+      "prize": "Open prizes",
+      "deadline": "rolling",
+      "deadlineLabel": "Rolling / Open",
+      "type": "hackathon",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "ai"
+      ],
+      "url": "https://aimlhacktathon2026.devpost.com/",
+      "country": "Global",
+      "addedDate": "2026-12-12",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-12"
+    },
+    {
       "id": 305853,
       "name": "bitsxlaMarató 2026",
       "desc": "Global hackathon open worldwide.",
@@ -1870,6 +1849,48 @@
         "general"
       ],
       "url": "https://bitsxlamarato-2026.devpost.com/",
+      "country": "Global",
+      "addedDate": "2026-12-12",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": 42197,
+      "name": "hack::peel 2026",
+      "desc": "Global hackathon open worldwide.",
+      "prize": "Open prizes",
+      "deadline": "rolling",
+      "deadlineLabel": "Rolling / Open",
+      "type": "hackathon",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "general"
+      ],
+      "url": "https://hack-peel.devpost.com/",
+      "country": "Global",
+      "addedDate": "2026-12-12",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": 618406,
+      "name": "AI Sprouts Winter Hackathon",
+      "desc": "Global hackathon open worldwide.",
+      "prize": "$100 in prizes",
+      "deadline": "rolling",
+      "deadlineLabel": "Rolling / Open",
+      "type": "hackathon",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "general"
+      ],
+      "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
       "country": "Global",
       "addedDate": "2026-12-12",
       "source": "devpost",
@@ -2003,48 +2024,6 @@
       "checkedAt": "2026-12-12"
     },
     {
-      "id": 368011,
-      "name": "Computational Science Challenge",
-      "desc": "Global hackathon open worldwide.",
-      "prize": "Open prizes",
-      "deadline": "rolling",
-      "deadlineLabel": "Rolling / Open",
-      "type": "hackathon",
-      "loc": [
-        "global"
-      ],
-      "sector": [
-        "general"
-      ],
-      "url": "https://computational-science.devpost.com/",
-      "country": "Global",
-      "addedDate": "2026-12-12",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-12"
-    },
-    {
-      "id": 464263,
-      "name": "Smart Infrastructure",
-      "desc": "Global hackathon open worldwide.",
-      "prize": "Open prizes",
-      "deadline": "rolling",
-      "deadlineLabel": "Rolling / Open",
-      "type": "hackathon",
-      "loc": [
-        "global"
-      ],
-      "sector": [
-        "general"
-      ],
-      "url": "https://smart-infrastructure.devpost.com/",
-      "country": "Global",
-      "addedDate": "2026-12-12",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-12"
-    },
-    {
       "id": 51998,
       "name": "GenomeX: Decoding the Blueprint of Life",
       "desc": "Global hackathon open worldwide.",
@@ -2087,8 +2066,8 @@
       "checkedAt": "2026-12-12"
     },
     {
-      "id": 607094,
-      "name": "BioDiscovery: Exploring the Science of Life",
+      "id": 464263,
+      "name": "Smart Infrastructure",
       "desc": "Global hackathon open worldwide.",
       "prize": "Open prizes",
       "deadline": "rolling",
@@ -2100,7 +2079,28 @@
       "sector": [
         "general"
       ],
-      "url": "https://biodiscovery.devpost.com/",
+      "url": "https://smart-infrastructure.devpost.com/",
+      "country": "Global",
+      "addedDate": "2026-12-12",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": 368011,
+      "name": "Computational Science Challenge",
+      "desc": "Global hackathon open worldwide.",
+      "prize": "Open prizes",
+      "deadline": "rolling",
+      "deadlineLabel": "Rolling / Open",
+      "type": "hackathon",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "general"
+      ],
+      "url": "https://computational-science.devpost.com/",
       "country": "Global",
       "addedDate": "2026-12-12",
       "source": "devpost",
@@ -2122,6 +2122,27 @@
         "general"
       ],
       "url": "https://neuro-quest.devpost.com/",
+      "country": "Global",
+      "addedDate": "2026-12-12",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": 607094,
+      "name": "BioDiscovery: Exploring the Science of Life",
+      "desc": "Global hackathon open worldwide.",
+      "prize": "Open prizes",
+      "deadline": "rolling",
+      "deadlineLabel": "Rolling / Open",
+      "type": "hackathon",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "general"
+      ],
+      "url": "https://biodiscovery.devpost.com/",
       "country": "Global",
       "addedDate": "2026-12-12",
       "source": "devpost",
@@ -2206,6 +2227,48 @@
         "ai"
       ],
       "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+      "country": "Global",
+      "addedDate": "2026-12-12",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": 614998,
+      "name": "HackTheFashion Global'26",
+      "desc": "Global hackathon open worldwide.",
+      "prize": "$5,000 in prizes",
+      "deadline": "rolling",
+      "deadlineLabel": "Rolling / Open",
+      "type": "hackathon",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "general"
+      ],
+      "url": "https://hackthefashion-global-26.devpost.com/",
+      "country": "Global",
+      "addedDate": "2026-12-12",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-12"
+    },
+    {
+      "id": 305989,
+      "name": "CSAI RESEARCH | WINTER 26",
+      "desc": "Global hackathon open worldwide.",
+      "prize": "$1,000 in prizes",
+      "deadline": "rolling",
+      "deadlineLabel": "Rolling / Open",
+      "type": "hackathon",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "general"
+      ],
+      "url": "https://csai-research-winter-26.devpost.com/",
       "country": "Global",
       "addedDate": "2026-12-12",
       "source": "devpost",
@@ -3178,69 +3241,6 @@
       "addedDate": "2026-12-12",
       "source": "curated",
       "verified": true,
-      "checkedAt": "2026-12-12"
-    },
-    {
-      "id": 30406,
-      "name": "10 Scholarship Opportunities Currently Open – December 10, 2026",
-      "desc": "1. University of Nottingham Developing Solutions Masters Scholarship 2027-2028The University of Nottingham Developing Solutions Masters Scholarship supports international students from Africa, India and selected Commonwealth countries who want to pursue a full-time master’s degree in the United Kingdom and contribute to the development of their home countries. The scholarship covers either 50% or 100% of [...]",
-      "prize": "See listing",
-      "deadline": "rolling",
-      "deadlineLabel": "Rolling / Open",
-      "type": "scholarship",
-      "loc": [
-        "global"
-      ],
-      "sector": [
-        "edtech"
-      ],
-      "url": "https://opportunitydesk.org/2026/12/10/10-scholarship-opportunities-currently-open-december-10-2026/",
-      "country": "Global",
-      "addedDate": "2026-12-12",
-      "source": "rss",
-      "verified": false,
-      "checkedAt": "2026-12-12"
-    },
-    {
-      "id": 94917,
-      "name": "Making Finance Work for Small Businesses: Unlocking Capital, Building Resilience and Driving Growth",
-      "desc": "Small businesses are powerful engines of economic growth, job creation, innovation and social mobility. They sustain households, strengthen local economies and create pathways out of poverty. Yet, for many small business owners, particularly those in developing economies, access to appropriate and affordable finance remains one of the most significant barriers to growth. Many entrepreneurs have [...]",
-      "prize": "See listing",
-      "deadline": "rolling",
-      "deadlineLabel": "Rolling / Open",
-      "type": "competition",
-      "loc": [
-        "global"
-      ],
-      "sector": [
-        "general"
-      ],
-      "url": "https://opportunitydesk.org/2026/12/10/making-finance-work-for-small-businesses-unlocking-capital-building-resilience-and-driving-growth/",
-      "country": "Global",
-      "addedDate": "2026-12-12",
-      "source": "rss",
-      "verified": false,
-      "checkedAt": "2026-12-12"
-    },
-    {
-      "id": 183530,
-      "name": "Just a Few Hours Left to Apply for the OD Impact Challenge 2026 for Young Changemakers!",
-      "desc": "Deadline: December 10, 2026 The countdown is on! Applications for the Opportunity Desk Impact Challenge (ODIC) 2026 are closing in just a few hours. If you have been planning to apply, this is your final opportunity to submit your application! Apply NOW before the deadline! Are you a young changemaker driving positive change in your community? Are [...]",
-      "prize": "See listing",
-      "deadline": "rolling",
-      "deadlineLabel": "Rolling / Open",
-      "type": "competition",
-      "loc": [
-        "global"
-      ],
-      "sector": [
-        "general"
-      ],
-      "url": "https://opportunitydesk.org/2026/12/10/just-a-few-hours-left-to-apply-for-the-od-impact-challenge-2026-for-young-changemakers/",
-      "country": "Global",
-      "addedDate": "2026-12-12",
-      "source": "rss",
-      "verified": false,
       "checkedAt": "2026-12-12"
     },
     {
