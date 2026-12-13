@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T23:38:58.287198+00:00",
+  "updated": "2026-12-13T23:26:50.753916+00:00",
   "count": 120,
   "verifiedCount": 120,
   "policy": "verified-only · persistent",
@@ -14,38 +14,6 @@
     "Search: 0"
   ],
   "opportunities": [
-    {
-      "title": "Artificiathon 2026",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "Monta Vista",
-      "amt": "Open prizes",
-      "deadline": "2026-12-05",
-      "elig": "Open — see official listing",
-      "link": "https://artificiathon-2026.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/022/420/datas/medium_square.png",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-11-29",
-      "liveAPI": true
-    },
-    {
-      "title": "Codeforces Round 1139 (Div. 2)",
-      "type": "Competition",
-      "country": "Global",
-      "org": "Codeforces",
-      "amt": "Rating + recognition",
-      "deadline": "2026-12-05",
-      "elig": "Open — see official listing",
-      "link": "https://codeforces.com/contest/2294",
-      "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
-      "img": "",
-      "source": "codeforces",
-      "verified": true,
-      "checkedAt": "2026-12-02",
-      "liveAPI": true
-    },
     {
       "title": "The Dawn of Superintelligence | Kaya AI Grand Challenge",
       "type": "Hackathon",
@@ -591,6 +559,22 @@
       "liveAPI": true
     },
     {
+      "title": "Codeforces Round 1142 (Div. 3)",
+      "type": "Competition",
+      "country": "Global",
+      "org": "Codeforces",
+      "amt": "Rating + recognition",
+      "deadline": "2026-12-22",
+      "elig": "Open — see official listing",
+      "link": "https://codeforces.com/contest/2298",
+      "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
+      "img": "",
+      "source": "codeforces",
+      "verified": true,
+      "checkedAt": "2026-12-13",
+      "liveAPI": true
+    },
+    {
       "title": "Inceptrix 3.0",
       "type": "Hackathon",
       "country": "Global",
@@ -671,6 +655,22 @@
       "liveAPI": true
     },
     {
+      "title": "InnovArt 2027: Art and Technology Hack Day",
+      "type": "Hackathon",
+      "country": "Global",
+      "org": "Binnovative",
+      "amt": "Open prizes",
+      "deadline": "2027-01-02",
+      "elig": "Open — see official listing",
+      "link": "https://innovart2027.devpost.com/",
+      "desc": "Global hackathon open worldwide.",
+      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/163/349/datas/medium_square.jpg",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-13",
+      "liveAPI": true
+    },
+    {
       "title": "Dairy Business Innovation Initiatives Program (DBI) Fiscal Year 2026",
       "type": "Grant",
       "country": "United States",
@@ -684,6 +684,22 @@
       "source": "grantsgov",
       "verified": true,
       "checkedAt": "2026-12-09",
+      "liveAPI": true
+    },
+    {
+      "title": "AI in Finance: Investing & Financial Decisions",
+      "type": "Hackathon",
+      "country": "Global",
+      "org": "Open Health AI Collective",
+      "amt": "Open prizes",
+      "deadline": "2027-01-10",
+      "elig": "Open — see official listing",
+      "link": "https://ai-in-finance-investing.devpost.com/",
+      "desc": "Global hackathon open worldwide.",
+      "img": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-13",
       "liveAPI": true
     },
     {
@@ -1913,22 +1929,6 @@
       "link": "https://bitsxlamarato-2026.devpost.com/",
       "desc": "Global hackathon open worldwide.",
       "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/045/968/datas/medium_square.png",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-12",
-      "liveAPI": true
-    },
-    {
-      "title": "Ryze Hacks 2026",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "ryze",
-      "amt": "$3,260 in prizes",
-      "deadline": null,
-      "elig": "Open — see official listing",
-      "link": "https://ryzehacks.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/975/028/datas/medium_square.png",
       "source": "devpost",
       "verified": true,
       "checkedAt": "2026-12-12",
