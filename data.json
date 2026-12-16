@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-15T04:24:30.324785+00:00",
-  "totalFound": 162,
+  "lastUpdated": "2026-12-16T03:25:35.638557+00:00",
+  "totalFound": 163,
   "opportunities": [
     {
       "id": 20,
@@ -23,90 +23,6 @@
       "source": "manual"
     },
     {
-      "id": 402647,
-      "name": "QNX Global Hackathon",
-      "desc": "Global hackathon open worldwide.",
-      "prize": "$50,000 in prizes",
-      "deadline": "2026-12-15",
-      "deadlineLabel": "2026-12-15",
-      "type": "hackathon",
-      "loc": [
-        "global"
-      ],
-      "sector": [
-        "general"
-      ],
-      "url": "https://qnx.devpost.com/",
-      "country": "Global",
-      "addedDate": "2026-12-15",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-15"
-    },
-    {
-      "id": 360303,
-      "name": "Creators AI Winter Challenge",
-      "desc": "Global hackathon open worldwide.",
-      "prize": "Open prizes",
-      "deadline": "2026-12-15",
-      "deadlineLabel": "2026-12-15",
-      "type": "hackathon",
-      "loc": [
-        "global"
-      ],
-      "sector": [
-        "ai"
-      ],
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "country": "Global",
-      "addedDate": "2026-12-15",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-15"
-    },
-    {
-      "id": 804709,
-      "name": "Silicon Valley Buildathon",
-      "desc": "Global hackathon open worldwide.",
-      "prize": "$500 in prizes",
-      "deadline": "2026-12-15",
-      "deadlineLabel": "2026-12-15",
-      "type": "hackathon",
-      "loc": [
-        "global"
-      ],
-      "sector": [
-        "general"
-      ],
-      "url": "https://silicon-valley-buildathon.devpost.com/",
-      "country": "Global",
-      "addedDate": "2026-12-15",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-15"
-    },
-    {
-      "id": 901854,
-      "name": "Codeforces Round 1141 (Div. 2)",
-      "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
-      "prize": "Rating + recognition",
-      "deadline": "2026-12-15",
-      "deadlineLabel": "2026-12-15",
-      "type": "competition",
-      "loc": [
-        "global"
-      ],
-      "sector": [
-        "edtech"
-      ],
-      "url": "https://codeforces.com/contest/2297",
-      "country": "Global",
-      "addedDate": "2026-12-15",
-      "source": "codeforces",
-      "verified": true,
-      "checkedAt": "2026-12-15"
-    },
-    {
       "id": 860603,
       "name": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
       "desc": "Global hackathon open worldwide.",
@@ -122,10 +38,31 @@
       ],
       "url": "https://ml-build-challenge-4.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": 360303,
+      "name": "Creators AI Winter Challenge",
+      "desc": "Global hackathon open worldwide.",
+      "prize": "Open prizes",
+      "deadline": "2026-12-17",
+      "deadlineLabel": "2026-12-17",
+      "type": "hackathon",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "ai"
+      ],
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "country": "Global",
+      "addedDate": "2026-12-16",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 631492,
@@ -143,10 +80,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/361526",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 521075,
@@ -164,10 +101,10 @@
       ],
       "url": "https://innovate-for-impact-32265.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 706201,
@@ -185,10 +122,10 @@
       ],
       "url": "https://ai-agents-founders-hetic-26.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 96493,
@@ -206,10 +143,10 @@
       ],
       "url": "https://stem-for-tomorrow.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 377450,
@@ -227,10 +164,10 @@
       ],
       "url": "https://perceive-drawing-challenge.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 395946,
@@ -248,10 +185,10 @@
       ],
       "url": "https://accessed-hacks.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 629611,
@@ -269,10 +206,10 @@
       ],
       "url": "https://codeforces.com/contest/2299",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "codeforces",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 589952,
@@ -290,10 +227,10 @@
       ],
       "url": "https://arbiter-hacks-v1.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 414812,
@@ -311,14 +248,14 @@
       ],
       "url": "https://codegeist2026.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
-      "id": 222745,
-      "name": "Codeforces Round 1142 (Div. 3)",
+      "id": 57769,
+      "name": "Codeforces Round (Div. 1)",
       "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
       "prize": "Rating + recognition",
       "deadline": "2026-12-22",
@@ -330,12 +267,12 @@
       "sector": [
         "edtech"
       ],
-      "url": "https://codeforces.com/contest/2298",
+      "url": "https://codeforces.com/contest/2302",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "codeforces",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 323277,
@@ -353,10 +290,31 @@
       ],
       "url": "https://inceptrix-hackathon.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": 115050,
+      "name": "Codeforces Round (Div. 3)",
+      "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
+      "prize": "Rating + recognition",
+      "deadline": "2026-12-24",
+      "deadlineLabel": "2026-12-24",
+      "type": "competition",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "edtech"
+      ],
+      "url": "https://codeforces.com/contest/2305",
+      "country": "Global",
+      "addedDate": "2026-12-16",
+      "source": "codeforces",
+      "verified": true,
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 185051,
@@ -374,10 +332,10 @@
       ],
       "url": "https://mca-2026-projects.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 120113,
@@ -395,10 +353,10 @@
       ],
       "url": "https://slayy-hacks.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 604830,
@@ -416,10 +374,52 @@
       ],
       "url": "https://genhacks-open.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": 97232,
+      "name": "Codeforces Round (Div. 2)",
+      "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
+      "prize": "Rating + recognition",
+      "deadline": "2026-12-26",
+      "deadlineLabel": "2026-12-26",
+      "type": "competition",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "edtech"
+      ],
+      "url": "https://codeforces.com/contest/2300",
+      "country": "Global",
+      "addedDate": "2026-12-16",
+      "source": "codeforces",
+      "verified": true,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": 296307,
+      "name": "Good Bye 2026",
+      "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
+      "prize": "Rating + recognition",
+      "deadline": "2026-12-29",
+      "deadlineLabel": "2026-12-29",
+      "type": "competition",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "edtech"
+      ],
+      "url": "https://codeforces.com/contest/2301",
+      "country": "Global",
+      "addedDate": "2026-12-16",
+      "source": "codeforces",
+      "verified": true,
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 635032,
@@ -437,10 +437,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/352741",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 10,
@@ -479,10 +479,10 @@
       ],
       "url": "https://ecwoc.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 13,
@@ -521,10 +521,10 @@
       ],
       "url": "https://innovart2027.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 328307,
@@ -542,10 +542,75 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/364006",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": 449100,
+      "name": "MIT Climate & Energy Prize 2027 ($100,000+ in prize money)",
+      "desc": "Deadline: January 4, 2027 Applications are open for the MIT Climate & Energy Prize 2027. The MIT Climate & Energy Prize competition seeks to move the world closer to net zero carbon emissions by empowering ambitious entrepreneurs to solve the world’s most difficult climate-related challenges. They are the largest and longest-running competition for student-led climate [...]",
+      "prize": "$100,000",
+      "deadline": "2027-01-04",
+      "deadlineLabel": "2027-01-04",
+      "type": "competition",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "edtech",
+        "climate"
+      ],
+      "url": "https://opportunitydesk.org/2026/12/15/mit-climate-energy-prize-2027/",
+      "country": "Global",
+      "addedDate": "2026-12-16",
+      "source": "rss",
+      "verified": false,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": 831322,
+      "name": "Presidential Precinct Global Democracy Fellowship 2027 (Funded)",
+      "desc": "Deadline: January 8, 2027 Applications are invited for the Presidential Precinct Global Democracy Fellowship 2027. The Global Democracy Fellowship brings together leaders working to strengthen civil society and democratic institutions in their home countries. Through workshops, simulations, site visits, and exchanges with faculty and practitioners, Fellows explore how to advance representation, protect rights, strengthen the [...]",
+      "prize": "See listing",
+      "deadline": "2027-01-08",
+      "deadlineLabel": "2027-01-08",
+      "type": "fellowship",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "general"
+      ],
+      "url": "https://opportunitydesk.org/2026/12/16/presidential-precinct-global-democracy-fellowship-2027/",
+      "country": "Global",
+      "addedDate": "2026-12-16",
+      "source": "rss",
+      "verified": false,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": 779742,
+      "name": "Penn-TNC Sustainability and Conservation Science Postdoctoral Fellowship 2027 ($70,000 stipend)",
+      "desc": "Deadline: January 8, 2027 Applications are open for the Penn-TNC Sustainability and Conservation Science Postdoctoral Fellowship 2027. This postdoctoral fellowship program aims to bridge the excellence in academic research at the University of Pennsylvania (Penn) and in conservation practice at The Nature Conservancy (TNC) to address climate and sustainability challenges, while creating a new generation [...]",
+      "prize": "$70,000",
+      "deadline": "2027-01-08",
+      "deadlineLabel": "2027-01-08",
+      "type": "fellowship",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "edtech",
+        "climate"
+      ],
+      "url": "https://opportunitydesk.org/2026/12/15/penn-tnc-sustainability-and-conservation-science-postdoctoral-fellowship-2027/",
+      "country": "Global",
+      "addedDate": "2026-12-16",
+      "source": "rss",
+      "verified": false,
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 111577,
@@ -563,10 +628,10 @@
       ],
       "url": "https://ai-in-finance-investing.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 344221,
@@ -584,10 +649,10 @@
       ],
       "url": "https://cognizant-agenticweb.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 184883,
@@ -605,31 +670,31 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/334326",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
-      "id": 591277,
-      "name": "Prince Claus Fund Seed Award 2027 (€5,000 prize)",
-      "desc": "Deadline: January 11, 2027 Applications are invited for the Prince Claus Fund Seed Award 2027. Each year, the Prince Claus Fund offers a Seed Award to 100 emerging artists working in contexts where cultural expression is under pressure. The Seed Award provides recipients with the support and space to deepen their artistic interests and inquiries and [...]",
-      "prize": "€5,000",
-      "deadline": "2027-01-11",
-      "deadlineLabel": "2027-01-11",
-      "type": "prize",
+      "id": 548793,
+      "name": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+      "desc": "Global hackathon open worldwide.",
+      "prize": "$25,000 in prizes",
+      "deadline": "2027-01-12",
+      "deadlineLabel": "2027-01-12",
+      "type": "hackathon",
       "loc": [
         "global"
       ],
       "sector": [
         "general"
       ],
-      "url": "https://opportunitydesk.org/2026/12/14/prince-claus-fund-seed-award-2027/",
+      "url": "https://cloud9.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
-      "source": "rss",
-      "verified": false,
-      "checkedAt": "2026-12-15"
+      "addedDate": "2026-12-16",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 669169,
@@ -647,10 +712,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/364033",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 835637,
@@ -668,15 +733,15 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/363510",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
-      "id": 834920,
-      "name": "ETH4D Faculty Exchange Teaching Stay Grants 2027 (up to 5,000 CHF)",
-      "desc": "Deadline: January 17, 2027 Applications are open for the ETH4D Faculty Exchange Teaching Stay Grants 2027. The ETH4D supports teaching activities of ETH scientists or ETH emeriti at partner institutions in low and lower-middle income countries. Activities include delivering lectures, courses or seminars; or attending collaboration meetings. Funding Eligibility All grant applications must be submitted [...]",
+      "id": 292709,
+      "name": "ETH for Development (ETH4D) Faculty Exchange Visiting Scientist Grant 2027 (up to 10,000 CHF)",
+      "desc": "Deadline: January 17, 2027 Applications are open for the ETH4D Visiting Scientist Grant 2027. ETH4D provides grants for visiting scientists, belonging to an academic institution in low and lower-middle income countries. The visiting scientist may visit ETH Zurich to conduct a short research stay or to co-develop a course with ETH Zurich scientists. Grant Eligibility [...]",
       "prize": "See listing",
       "deadline": "2027-01-17",
       "deadlineLabel": "2027-01-17",
@@ -687,75 +752,12 @@
       "sector": [
         "general"
       ],
-      "url": "https://opportunitydesk.org/2026/12/14/eth4d-faculty-exchange-teaching-stay-grants-2027/",
+      "url": "https://opportunitydesk.org/2026/12/15/eth4d-faculty-exchange-visiting-scientist-grant-2027/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "rss",
       "verified": false,
-      "checkedAt": "2026-12-15"
-    },
-    {
-      "id": 431448,
-      "name": "Running Start Fellowship Program 2027 ($2,000 stipend)",
-      "desc": "Deadline: January 31, 2027 Applications are open for the Running Start Fellowship Program 2027. As part of the fellowship, you will acquire hands-on organizational experience in a nonprofit setting, work alongside Running Start staff on a defined project and practice professional and leadership skills alongside a politically inclusive cohort of young leaders. During the Running [...]",
-      "prize": "$2,000",
-      "deadline": "2027-01-31",
-      "deadlineLabel": "2027-01-31",
-      "type": "fellowship",
-      "loc": [
-        "global"
-      ],
-      "sector": [
-        "general"
-      ],
-      "url": "https://opportunitydesk.org/2026/12/14/running-start-fellowship-program-2027/",
-      "country": "Global",
-      "addedDate": "2026-12-15",
-      "source": "rss",
-      "verified": false,
-      "checkedAt": "2026-12-15"
-    },
-    {
-      "id": 28567,
-      "name": "Running Start/Walmart Congressional Fellowship 2027 ($1,000 stipend)",
-      "desc": "Deadline: January 31, 2027 Applications are open for the Running Start/Walmart Congressional Fellowship 2027. They are inviting young women who are interested in politics to apply for this fellowship which provides the opportunity to intern for a member of Congress, either in a District Office or on Capitol Hill in Washington, DC. In the process, [...]",
-      "prize": "$1,000",
-      "deadline": "2027-01-31",
-      "deadlineLabel": "2027-01-31",
-      "type": "fellowship",
-      "loc": [
-        "global"
-      ],
-      "sector": [
-        "women"
-      ],
-      "url": "https://opportunitydesk.org/2026/12/14/running-start-walmart-congressional-fellowship-2027/",
-      "country": "Global",
-      "addedDate": "2026-12-15",
-      "source": "rss",
-      "verified": false,
-      "checkedAt": "2026-12-15"
-    },
-    {
-      "id": 170180,
-      "name": "1834 Foundation Fellowship 2027",
-      "desc": "Deadline: January 31, 2027 Applications are open for the 1834 Foundation Fellowship 2027. Named in honor of the year that slavery was abolished in the British Empire, the 1834 Fellowship will seek out 20 high-potential Black youth every year who wish to enter or increase their capacity for civic leadership roles and support them in [...]",
-      "prize": "See listing",
-      "deadline": "2027-01-31",
-      "deadlineLabel": "2027-01-31",
-      "type": "fellowship",
-      "loc": [
-        "global"
-      ],
-      "sector": [
-        "bipoc"
-      ],
-      "url": "https://opportunitydesk.org/2026/12/14/1834-foundation-fellowship-2027/",
-      "country": "Global",
-      "addedDate": "2026-12-15",
-      "source": "rss",
-      "verified": false,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 225393,
@@ -773,10 +775,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/364330",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 885540,
@@ -794,31 +796,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/364346",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
-    },
-    {
-      "id": 553522,
-      "name": "Govern for America Fellowship 2027 (Paid)",
-      "desc": "Deadline: February 5, 2027 Applications are open for the Govern for America Fellowship 2027. The GFA Fellowship is a two-year paid opportunity for recent graduates to serve in high-impact roles in governments across the country as a part of a diverse community of engaged leaders. Govern For America is searching for the next generation of [...]",
-      "prize": "See listing",
-      "deadline": "2027-02-05",
-      "deadlineLabel": "2027-02-05",
-      "type": "fellowship",
-      "loc": [
-        "global"
-      ],
-      "sector": [
-        "general"
-      ],
-      "url": "https://opportunitydesk.org/2026/12/14/govern-for-america-fellowship-2027/",
-      "country": "Global",
-      "addedDate": "2026-12-15",
-      "source": "rss",
-      "verified": false,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 747996,
@@ -838,10 +819,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/364160",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 14,
@@ -880,10 +861,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/363622",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 396693,
@@ -901,10 +882,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/364206",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 643896,
@@ -922,10 +903,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/357498",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 145318,
@@ -943,10 +924,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/364255",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 86119,
@@ -964,10 +945,31 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/362551",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": 104103,
+      "name": "GCSP Prize for Transformative Futures in Peace and Security 2027",
+      "desc": "Deadline: March 17, 2027 Applications are open for the Geneva Centre for Security Policy (GCSP) Prize for Transformative Futures in Peace and Security 2027. Under the leadership of Ambassador Thomas Greminger, Executive Director of the GCSP, the Prize for Transformative Futures in Peace and Security was initiated by Professor Nayef Al-Rodhan, Director of the Geopolitics [...]",
+      "prize": "See listing",
+      "deadline": "2027-03-17",
+      "deadlineLabel": "2027-03-17",
+      "type": "prize",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "general"
+      ],
+      "url": "https://opportunitydesk.org/2026/12/16/gcsp-prize-for-transformative-futures-in-peace-and-security-2027/",
+      "country": "Global",
+      "addedDate": "2026-12-16",
+      "source": "rss",
+      "verified": false,
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 18,
@@ -1005,10 +1007,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/351947",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 474778,
@@ -1026,10 +1028,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/324456",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 19,
@@ -1088,10 +1090,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/359757",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 778334,
@@ -1109,10 +1111,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/359671",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 893151,
@@ -1130,10 +1132,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/353413",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 207621,
@@ -1151,10 +1153,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/332894",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 767064,
@@ -1172,10 +1174,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/359966",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 94575,
@@ -1193,10 +1195,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/364244",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 635429,
@@ -1214,10 +1216,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/357725",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 72236,
@@ -1235,10 +1237,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/357730",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 563235,
@@ -1256,10 +1258,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/345241",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 77661,
@@ -1277,10 +1279,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/357805",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 218339,
@@ -1298,10 +1300,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/359675",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 83496,
@@ -1319,10 +1321,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/325932",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 119823,
@@ -1340,10 +1342,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/359758",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 381068,
@@ -1361,10 +1363,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/359669",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 219755,
@@ -1382,10 +1384,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/360611",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 682696,
@@ -1403,10 +1405,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/358824",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 412583,
@@ -1424,10 +1426,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/362576",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 454414,
@@ -1445,10 +1447,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/329436",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 600254,
@@ -1466,10 +1468,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/361008",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 769870,
@@ -1487,10 +1489,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/360664",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 260735,
@@ -1508,10 +1510,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/45810",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 794950,
@@ -1529,10 +1531,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/112354",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 688081,
@@ -1550,10 +1552,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/350230",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 11,
@@ -1834,10 +1836,10 @@
       "source": "manual"
     },
     {
-      "id": 889587,
-      "name": "Dev Winter of Creativity",
+      "id": 804709,
+      "name": "Silicon Valley Buildathon",
       "desc": "Global hackathon open worldwide.",
-      "prize": "Open prizes",
+      "prize": "$500 in prizes",
       "deadline": "rolling",
       "deadlineLabel": "Rolling / Open",
       "type": "hackathon",
@@ -1847,12 +1849,12 @@
       "sector": [
         "general"
       ],
-      "url": "https://devwoc.devpost.com/",
+      "url": "https://silicon-valley-buildathon.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 189613,
@@ -1870,10 +1872,10 @@
       ],
       "url": "https://meltdown-hacks.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 723865,
@@ -1891,10 +1893,31 @@
       ],
       "url": "https://arioron-think-2026.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": 889587,
+      "name": "Dev Winter of Creativity",
+      "desc": "Global hackathon open worldwide.",
+      "prize": "Open prizes",
+      "deadline": "rolling",
+      "deadlineLabel": "Rolling / Open",
+      "type": "hackathon",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "general"
+      ],
+      "url": "https://devwoc.devpost.com/",
+      "country": "Global",
+      "addedDate": "2026-12-16",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 74770,
@@ -1912,10 +1935,10 @@
       ],
       "url": "https://ryzehacks.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 881324,
@@ -1933,10 +1956,10 @@
       ],
       "url": "https://hack4service-neurohack.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 698212,
@@ -1954,10 +1977,10 @@
       ],
       "url": "https://hackstead.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 199714,
@@ -1975,73 +1998,10 @@
       ],
       "url": "https://frontier26.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
-    },
-    {
-      "id": 493978,
-      "name": "Future Materials",
-      "desc": "Global hackathon open worldwide.",
-      "prize": "Open prizes",
-      "deadline": "rolling",
-      "deadlineLabel": "Rolling / Open",
-      "type": "hackathon",
-      "loc": [
-        "global"
-      ],
-      "sector": [
-        "general"
-      ],
-      "url": "https://future-materials.devpost.com/",
-      "country": "Global",
-      "addedDate": "2026-12-15",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-15"
-    },
-    {
-      "id": 464263,
-      "name": "Smart Infrastructure",
-      "desc": "Global hackathon open worldwide.",
-      "prize": "Open prizes",
-      "deadline": "rolling",
-      "deadlineLabel": "Rolling / Open",
-      "type": "hackathon",
-      "loc": [
-        "global"
-      ],
-      "sector": [
-        "general"
-      ],
-      "url": "https://smart-infrastructure.devpost.com/",
-      "country": "Global",
-      "addedDate": "2026-12-15",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-15"
-    },
-    {
-      "id": 368011,
-      "name": "Computational Science Challenge",
-      "desc": "Global hackathon open worldwide.",
-      "prize": "Open prizes",
-      "deadline": "rolling",
-      "deadlineLabel": "Rolling / Open",
-      "type": "hackathon",
-      "loc": [
-        "global"
-      ],
-      "sector": [
-        "general"
-      ],
-      "url": "https://computational-science.devpost.com/",
-      "country": "Global",
-      "addedDate": "2026-12-15",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 51998,
@@ -2059,14 +2019,14 @@
       ],
       "url": "https://genomex.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
-      "id": 14554,
-      "name": "NeuroQuest - Exploring the Science of the Mind",
+      "id": 368011,
+      "name": "Computational Science Challenge",
       "desc": "Global hackathon open worldwide.",
       "prize": "Open prizes",
       "deadline": "rolling",
@@ -2078,12 +2038,54 @@
       "sector": [
         "general"
       ],
-      "url": "https://neuro-quest.devpost.com/",
+      "url": "https://computational-science.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": 464263,
+      "name": "Smart Infrastructure",
+      "desc": "Global hackathon open worldwide.",
+      "prize": "Open prizes",
+      "deadline": "rolling",
+      "deadlineLabel": "Rolling / Open",
+      "type": "hackathon",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "general"
+      ],
+      "url": "https://smart-infrastructure.devpost.com/",
+      "country": "Global",
+      "addedDate": "2026-12-16",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": 493978,
+      "name": "Future Materials",
+      "desc": "Global hackathon open worldwide.",
+      "prize": "Open prizes",
+      "deadline": "rolling",
+      "deadlineLabel": "Rolling / Open",
+      "type": "hackathon",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "general"
+      ],
+      "url": "https://future-materials.devpost.com/",
+      "country": "Global",
+      "addedDate": "2026-12-16",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 607094,
@@ -2101,10 +2103,31 @@
       ],
       "url": "https://biodiscovery.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": 14554,
+      "name": "NeuroQuest - Exploring the Science of the Mind",
+      "desc": "Global hackathon open worldwide.",
+      "prize": "Open prizes",
+      "deadline": "rolling",
+      "deadlineLabel": "Rolling / Open",
+      "type": "hackathon",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "general"
+      ],
+      "url": "https://neuro-quest.devpost.com/",
+      "country": "Global",
+      "addedDate": "2026-12-16",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 598221,
@@ -2122,10 +2145,10 @@
       ],
       "url": "https://ai-for-humanity.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 445482,
@@ -2143,10 +2166,10 @@
       ],
       "url": "https://neuroai-hackathon.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 706772,
@@ -2164,10 +2187,10 @@
       ],
       "url": "https://urbanforge.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 794917,
@@ -2185,10 +2208,10 @@
       ],
       "url": "https://constructed-2026.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 572702,
@@ -2206,10 +2229,10 @@
       ],
       "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 614998,
@@ -2227,10 +2250,10 @@
       ],
       "url": "https://hackthefashion-global-26.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 305989,
@@ -2248,10 +2271,10 @@
       ],
       "url": "https://csai-research-winter-26.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 399117,
@@ -2269,10 +2292,10 @@
       ],
       "url": "https://305codefestdec2026.devpost.com/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "devpost",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 262488,
@@ -2290,10 +2313,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/362086",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 220657,
@@ -2311,10 +2334,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/325599",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 285954,
@@ -2332,10 +2355,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/336962",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 416033,
@@ -2355,10 +2378,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/300997",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 248668,
@@ -2376,10 +2399,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/358912",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 617479,
@@ -2397,10 +2420,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/358783",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 45417,
@@ -2418,10 +2441,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/334905",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 872370,
@@ -2439,10 +2462,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/359724",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 91457,
@@ -2460,10 +2483,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/352290",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 547082,
@@ -2481,10 +2504,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/350831",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 646240,
@@ -2502,10 +2525,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/363836",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 661392,
@@ -2523,10 +2546,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/327658",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 261848,
@@ -2544,10 +2567,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/363966",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 682749,
@@ -2565,10 +2588,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/363967",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 249607,
@@ -2586,10 +2609,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/359156",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 560550,
@@ -2607,10 +2630,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/329806",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 29049,
@@ -2628,10 +2651,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/360643",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 656451,
@@ -2649,10 +2672,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/360644",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 871607,
@@ -2670,10 +2693,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/363369",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 81093,
@@ -2691,10 +2714,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/339728",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 71681,
@@ -2712,10 +2735,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/360634",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 314683,
@@ -2733,10 +2756,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/360592",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 59756,
@@ -2754,10 +2777,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/359266",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 57819,
@@ -2775,10 +2798,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/363944",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 707560,
@@ -2796,10 +2819,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/336244",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 444950,
@@ -2817,10 +2840,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/353475",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 29139,
@@ -2838,10 +2861,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/360585",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 322708,
@@ -2859,10 +2882,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/360584",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 30569,
@@ -2880,10 +2903,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/333638",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 301129,
@@ -2901,10 +2924,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/363242",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 668535,
@@ -2922,10 +2945,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/363169",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 427257,
@@ -2943,10 +2966,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/363049",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 394286,
@@ -2964,10 +2987,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/360183",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 474884,
@@ -2985,10 +3008,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/356837",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 592446,
@@ -3006,10 +3029,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/361317",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 522778,
@@ -3027,10 +3050,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/363025",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 189233,
@@ -3048,10 +3071,10 @@
       ],
       "url": "https://www.grants.gov/search-results-detail/362062",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "grantsgov",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 779416,
@@ -3069,10 +3092,10 @@
       ],
       "url": "https://www.ycombinator.com/apply",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "curated",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 719530,
@@ -3090,10 +3113,10 @@
       ],
       "url": "https://www.techstars.com/apply",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "curated",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 330862,
@@ -3111,10 +3134,10 @@
       ],
       "url": "https://www.antler.co/apply",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "curated",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 252186,
@@ -3132,10 +3155,10 @@
       ],
       "url": "https://www.nvidia.com/en-us/startups/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "curated",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 103495,
@@ -3153,10 +3176,10 @@
       ],
       "url": "https://aws.amazon.com/activate/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "curated",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 499007,
@@ -3174,10 +3197,10 @@
       ],
       "url": "https://cloud.google.com/startup",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "curated",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 157650,
@@ -3195,10 +3218,10 @@
       ],
       "url": "https://seedfund.nsf.gov/",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "curated",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 17814,
@@ -3216,10 +3239,10 @@
       ],
       "url": "https://startupbangladesh.gov.bd/",
       "country": "Bangladesh",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "curated",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 477227,
@@ -3237,10 +3260,10 @@
       ],
       "url": "https://idea.gov.bd/",
       "country": "Bangladesh",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "curated",
       "verified": true,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 894561,
@@ -3258,10 +3281,10 @@
       ],
       "url": "https://opportunitydesk.org/2026/12/14/10-fellowship-opportunities-currently-open-december-14-2026/",
       "country": "United States",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "rss",
       "verified": false,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 357571,
@@ -3279,10 +3302,10 @@
       ],
       "url": "https://opportunitydesk.org/2026/12/14/how-to-craft-a-compelling-scholarship-application-story/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "rss",
       "verified": false,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 783287,
@@ -3300,10 +3323,10 @@
       ],
       "url": "https://grantsdatabase.org/2026/12/14/nigeria-375-million-food-aid-decline-hunger-2027-funding/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "rss",
       "verified": false,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 315664,
@@ -3321,10 +3344,10 @@
       ],
       "url": "https://grantsdatabase.org/2026/12/10/how-to-find-funding-opportunities-that-may-reopen-in-2027/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "rss",
       "verified": false,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 854326,
@@ -3342,10 +3365,10 @@
       ],
       "url": "https://grantsdatabase.org/2026/12/08/how-to-review-unsuccessful-grant-applications/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "rss",
       "verified": false,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 245779,
@@ -3363,10 +3386,10 @@
       ],
       "url": "https://grantsdatabase.org/2026/12/08/nigeria-18-5-million-loss-damage-fund-2-8-billion-climate-recovery/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "rss",
       "verified": false,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 290299,
@@ -3384,10 +3407,10 @@
       ],
       "url": "https://grantsdatabase.org/2026/11/30/nigeria-4-6-billion-health-grants-community-services-funding-trail/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "rss",
       "verified": false,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     },
     {
       "id": 534689,
@@ -3405,10 +3428,10 @@
       ],
       "url": "https://grantsdatabase.org/2026/11/23/nigeria-foreign-aid-bill-sb1034-20-million-minimum-fine-ngo-funding/",
       "country": "Global",
-      "addedDate": "2026-12-15",
+      "addedDate": "2026-12-16",
       "source": "rss",
       "verified": false,
-      "checkedAt": "2026-12-15"
+      "checkedAt": "2026-12-16"
     }
   ]
 }

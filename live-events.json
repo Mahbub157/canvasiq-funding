@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T04:24:30.324785+00:00",
+  "updated": "2026-12-16T03:25:35.638557+00:00",
   "count": 120,
   "verifiedCount": 120,
   "policy": "verified-only · persistent",
@@ -8,60 +8,12 @@
     "Challenge.gov: 0",
     "HeroX: 0",
     "Grants.gov: 80",
-    "Codeforces: 3",
+    "Codeforces: 7",
     "Curated: 10",
-    "RSS: 14",
+    "RSS: 13",
     "Search: 0"
   ],
   "opportunities": [
-    {
-      "title": "Reddit’s Game of the Day Hackathon",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "reddit",
-      "amt": "$35,000 in prizes",
-      "deadline": "2026-12-08",
-      "elig": "Open — see official listing",
-      "link": "https://redditgameofday2026.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/533/494/datas/medium_square.png",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-11-16",
-      "liveAPI": true
-    },
-    {
-      "title": "ICPC 2026 Online Challenge 2 powered by Huawei",
-      "type": "Competition",
-      "country": "Global",
-      "org": "Codeforces",
-      "amt": "Rating + recognition",
-      "deadline": "2026-12-08",
-      "elig": "Open — see official listing",
-      "link": "https://codeforces.com/contest/2291",
-      "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
-      "img": "",
-      "source": "codeforces",
-      "verified": true,
-      "checkedAt": "2026-11-21",
-      "liveAPI": true
-    },
-    {
-      "title": "Kotlin Heroes: Episode 15",
-      "type": "Competition",
-      "country": "Global",
-      "org": "Codeforces",
-      "amt": "Rating + recognition",
-      "deadline": "2026-12-08",
-      "elig": "Open — see official listing",
-      "link": "https://codeforces.com/contest/2282",
-      "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
-      "img": "",
-      "source": "codeforces",
-      "verified": true,
-      "checkedAt": "2026-12-05",
-      "liveAPI": true
-    },
     {
       "title": "SafeSpace Hacks - Judges Needed",
       "type": "Hackathon",
@@ -511,6 +463,22 @@
       "liveAPI": true
     },
     {
+      "title": "Codeforces Round (Div. 1)",
+      "type": "Competition",
+      "country": "Global",
+      "org": "Codeforces",
+      "amt": "Rating + recognition",
+      "deadline": "2026-12-22",
+      "elig": "Open — see official listing",
+      "link": "https://codeforces.com/contest/2302",
+      "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
+      "img": "",
+      "source": "codeforces",
+      "verified": true,
+      "checkedAt": "2026-12-16",
+      "liveAPI": true
+    },
+    {
       "title": "Inceptrix 3.0",
       "type": "Hackathon",
       "country": "Global",
@@ -572,6 +540,22 @@
       "source": "devpost",
       "verified": true,
       "checkedAt": "2026-12-02",
+      "liveAPI": true
+    },
+    {
+      "title": "Good Bye 2026",
+      "type": "Competition",
+      "country": "Global",
+      "org": "Codeforces",
+      "amt": "Rating + recognition",
+      "deadline": "2026-12-29",
+      "elig": "Open — see official listing",
+      "link": "https://codeforces.com/contest/2301",
+      "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
+      "img": "",
+      "source": "codeforces",
+      "verified": true,
+      "checkedAt": "2026-12-16",
       "liveAPI": true
     },
     {
@@ -700,6 +684,22 @@
       "source": "grantsgov",
       "verified": true,
       "checkedAt": "2026-10-08",
+      "liveAPI": true
+    },
+    {
+      "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+      "type": "Hackathon",
+      "country": "Global",
+      "org": "Cloud9",
+      "amt": "$25,000 in prizes",
+      "deadline": "2027-01-12",
+      "elig": "Open — see official listing",
+      "link": "https://cloud9.devpost.com/",
+      "desc": "Global hackathon open worldwide.",
+      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/636/541/datas/medium_square.png",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-16",
       "liveAPI": true
     },
     {
