@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-16T03:25:35.638557+00:00",
-  "totalFound": 163,
+  "lastUpdated": "2026-12-16T18:37:21.208827+00:00",
+  "totalFound": 165,
   "opportunities": [
     {
       "id": 20,
@@ -23,27 +23,6 @@
       "source": "manual"
     },
     {
-      "id": 860603,
-      "name": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
-      "desc": "Global hackathon open worldwide.",
-      "prize": "Open prizes",
-      "deadline": "2026-12-16",
-      "deadlineLabel": "2026-12-16",
-      "type": "hackathon",
-      "loc": [
-        "global"
-      ],
-      "sector": [
-        "general"
-      ],
-      "url": "https://ml-build-challenge-4.devpost.com/",
-      "country": "Global",
-      "addedDate": "2026-12-16",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-16"
-    },
-    {
       "id": 360303,
       "name": "Creators AI Winter Challenge",
       "desc": "Global hackathon open worldwide.",
@@ -61,27 +40,6 @@
       "country": "Global",
       "addedDate": "2026-12-16",
       "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-16"
-    },
-    {
-      "id": 631492,
-      "name": "The Genesis Mission: Transforming Science and Energy with AI",
-      "desc": "US federal grant from PAMS-SC. Opportunity #DE-FOA-0003612.",
-      "prize": "Federal grant",
-      "deadline": "2026-12-17",
-      "deadlineLabel": "2026-12-17",
-      "type": "grant",
-      "loc": [
-        "national"
-      ],
-      "sector": [
-        "ai"
-      ],
-      "url": "https://www.grants.gov/search-results-detail/361526",
-      "country": "United States",
-      "addedDate": "2026-12-16",
-      "source": "grantsgov",
       "verified": true,
       "checkedAt": "2026-12-16"
     },
@@ -254,8 +212,8 @@
       "checkedAt": "2026-12-16"
     },
     {
-      "id": 57769,
-      "name": "Codeforces Round (Div. 1)",
+      "id": 760240,
+      "name": "Codeforces Round 1142 (Div. 1)",
       "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
       "prize": "Rating + recognition",
       "deadline": "2026-12-22",
@@ -268,6 +226,48 @@
         "edtech"
       ],
       "url": "https://codeforces.com/contest/2302",
+      "country": "Global",
+      "addedDate": "2026-12-16",
+      "source": "codeforces",
+      "verified": true,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": 467750,
+      "name": "Codeforces Round 1142 (Div. 2)",
+      "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
+      "prize": "Rating + recognition",
+      "deadline": "2026-12-22",
+      "deadlineLabel": "2026-12-22",
+      "type": "competition",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "edtech"
+      ],
+      "url": "https://codeforces.com/contest/2303",
+      "country": "Global",
+      "addedDate": "2026-12-16",
+      "source": "codeforces",
+      "verified": true,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": 842990,
+      "name": "Codeforces Round 1142 (Div. 3)",
+      "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
+      "prize": "Rating + recognition",
+      "deadline": "2026-12-22",
+      "deadlineLabel": "2026-12-22",
+      "type": "competition",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "edtech"
+      ],
+      "url": "https://codeforces.com/contest/2304",
       "country": "Global",
       "addedDate": "2026-12-16",
       "source": "codeforces",
@@ -296,8 +296,8 @@
       "checkedAt": "2026-12-16"
     },
     {
-      "id": 115050,
-      "name": "Codeforces Round (Div. 3)",
+      "id": 799099,
+      "name": "Codeforces Round 1143 (Div. 3)",
       "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
       "prize": "Rating + recognition",
       "deadline": "2026-12-24",
@@ -380,8 +380,8 @@
       "checkedAt": "2026-12-16"
     },
     {
-      "id": 97232,
-      "name": "Codeforces Round (Div. 2)",
+      "id": 317525,
+      "name": "Codeforces Round 1144 (Div. 2)",
       "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
       "prize": "Rating + recognition",
       "deadline": "2026-12-26",
@@ -548,10 +548,31 @@
       "checkedAt": "2026-12-16"
     },
     {
-      "id": 449100,
-      "name": "MIT Climate & Energy Prize 2027 ($100,000+ in prize money)",
-      "desc": "Deadline: January 4, 2027 Applications are open for the MIT Climate & Energy Prize 2027. The MIT Climate & Energy Prize competition seeks to move the world closer to net zero carbon emissions by empowering ambitious entrepreneurs to solve the world’s most difficult climate-related challenges. They are the largest and longest-running competition for student-led climate [...]",
-      "prize": "$100,000",
+      "id": 232167,
+      "name": "Instituut Gak Fellowship at NIAS 2027-2028 (Stipend available)",
+      "desc": "Deadline: January 4, 2027 Applications are open for the Instituut Gak Fellowship at NIAS 2027-2028. The fellowship allows researchers to concentrate fully on a topic in social security or labour market policy. Fellows may produce new academic knowledge, preferably leading to publications, develop a grant proposal, or work on solutions to practical problems. At Netherlands [...]",
+      "prize": "See listing",
+      "deadline": "2027-01-04",
+      "deadlineLabel": "2027-01-04",
+      "type": "fellowship",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "general"
+      ],
+      "url": "https://opportunitydesk.org/2026/12/16/instituut-gak-fellowship-at-nias-2027-2028/",
+      "country": "Global",
+      "addedDate": "2026-12-16",
+      "source": "rss",
+      "verified": false,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": 382708,
+      "name": "Indigenous Youth Biodiversity Workshop 2027",
+      "desc": "Deadline: January 4, 2027 Applications are open for the Indigenous Youth Biodiversity Workshop 2027. Indigenous Peoples play a fundamental role in caring for biodiversity, sustaining ecosystems, and safeguarding knowledge, cultures, and practices across generations. Indigenous youth are central to the continuity of this knowledge and the advancement of community-led solutions to the interconnected challenges of [...]",
+      "prize": "See listing",
       "deadline": "2027-01-04",
       "deadlineLabel": "2027-01-04",
       "type": "competition",
@@ -559,10 +580,9 @@
         "global"
       ],
       "sector": [
-        "edtech",
-        "climate"
+        "general"
       ],
-      "url": "https://opportunitydesk.org/2026/12/15/mit-climate-energy-prize-2027/",
+      "url": "https://opportunitydesk.org/2026/12/16/indigenous-youth-biodiversity-workshop-2027/",
       "country": "Global",
       "addedDate": "2026-12-16",
       "source": "rss",
@@ -584,28 +604,6 @@
         "general"
       ],
       "url": "https://opportunitydesk.org/2026/12/16/presidential-precinct-global-democracy-fellowship-2027/",
-      "country": "Global",
-      "addedDate": "2026-12-16",
-      "source": "rss",
-      "verified": false,
-      "checkedAt": "2026-12-16"
-    },
-    {
-      "id": 779742,
-      "name": "Penn-TNC Sustainability and Conservation Science Postdoctoral Fellowship 2027 ($70,000 stipend)",
-      "desc": "Deadline: January 8, 2027 Applications are open for the Penn-TNC Sustainability and Conservation Science Postdoctoral Fellowship 2027. This postdoctoral fellowship program aims to bridge the excellence in academic research at the University of Pennsylvania (Penn) and in conservation practice at The Nature Conservancy (TNC) to address climate and sustainability challenges, while creating a new generation [...]",
-      "prize": "$70,000",
-      "deadline": "2027-01-08",
-      "deadlineLabel": "2027-01-08",
-      "type": "fellowship",
-      "loc": [
-        "global"
-      ],
-      "sector": [
-        "edtech",
-        "climate"
-      ],
-      "url": "https://opportunitydesk.org/2026/12/15/penn-tnc-sustainability-and-conservation-science-postdoctoral-fellowship-2027/",
       "country": "Global",
       "addedDate": "2026-12-16",
       "source": "rss",
@@ -718,6 +716,48 @@
       "checkedAt": "2026-12-16"
     },
     {
+      "id": 34442,
+      "name": "Syntax Summit",
+      "desc": "Global hackathon open worldwide.",
+      "prize": "Open prizes",
+      "deadline": "2027-01-14",
+      "deadlineLabel": "2027-01-14",
+      "type": "hackathon",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "general"
+      ],
+      "url": "https://syntax-summit.devpost.com/",
+      "country": "Global",
+      "addedDate": "2026-12-16",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": 328346,
+      "name": "Code for Humanity",
+      "desc": "Global hackathon open worldwide.",
+      "prize": "Open prizes",
+      "deadline": "2027-01-15",
+      "deadlineLabel": "2027-01-15",
+      "type": "hackathon",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "general"
+      ],
+      "url": "https://code-for-humanity.devpost.com/",
+      "country": "Global",
+      "addedDate": "2026-12-16",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-16"
+    },
+    {
       "id": 835637,
       "name": "NOI: PROSPECT Program: Providing Opportunities for Specialized Education in Critical Technologies",
       "desc": "US federal grant from DOE-GFO. Opportunity #DE-FOA-0003662.",
@@ -739,20 +779,41 @@
       "checkedAt": "2026-12-16"
     },
     {
-      "id": 292709,
-      "name": "ETH for Development (ETH4D) Faculty Exchange Visiting Scientist Grant 2027 (up to 10,000 CHF)",
-      "desc": "Deadline: January 17, 2027 Applications are open for the ETH4D Visiting Scientist Grant 2027. ETH4D provides grants for visiting scientists, belonging to an academic institution in low and lower-middle income countries. The visiting scientist may visit ETH Zurich to conduct a short research stay or to co-develop a course with ETH Zurich scientists. Grant Eligibility [...]",
+      "id": 650238,
+      "name": "Little Big Fellowship 2027 for Nonprofit and Social Enterprise Leaders",
+      "desc": "Deadline: January 17, 2027 Are you leading a social impact organization in its early stages? Applications are open for the Little Big Fellowship 2027. Join this 8-month fellowship, February to September 2027, for funder readiness training and mentorship. As part if the fellowship, you will: Eligibility Application Be specific and concise. They value clear, short [...]",
       "prize": "See listing",
       "deadline": "2027-01-17",
       "deadlineLabel": "2027-01-17",
-      "type": "grant",
+      "type": "fellowship",
       "loc": [
         "global"
       ],
       "sector": [
         "general"
       ],
-      "url": "https://opportunitydesk.org/2026/12/15/eth4d-faculty-exchange-visiting-scientist-grant-2027/",
+      "url": "https://opportunitydesk.org/2026/12/16/little-big-fellowship-2027/",
+      "country": "Global",
+      "addedDate": "2026-12-16",
+      "source": "rss",
+      "verified": false,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": 634382,
+      "name": "Richard C. Longworth Media Fellowships 2027 (up to $20,000)",
+      "desc": "Deadline: February 1, 2027 Applications are open for the Richard C. Longworth Media Fellowships 2027. This grant aims to promote international reporting by Midwestern journalists. The Longworth Media Fellowships are made possible by a grant from The Clinton Family Fund to honor Richard C. Longworth, a former Chicago Tribune foreign correspondent and now Distinguished Fellow [...]",
+      "prize": "$20,000",
+      "deadline": "2027-02-01",
+      "deadlineLabel": "2027-02-01",
+      "type": "fellowship",
+      "loc": [
+        "global"
+      ],
+      "sector": [
+        "general"
+      ],
+      "url": "https://opportunitydesk.org/2026/12/16/richard-c-longworth-media-fellowships-2027/",
       "country": "Global",
       "addedDate": "2026-12-16",
       "source": "rss",
@@ -1215,6 +1276,27 @@
         "general"
       ],
       "url": "https://www.grants.gov/search-results-detail/357725",
+      "country": "United States",
+      "addedDate": "2026-12-16",
+      "source": "grantsgov",
+      "verified": true,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": 631492,
+      "name": "The Genesis Mission: Transforming Science and Energy with AI",
+      "desc": "US federal grant from PAMS-SC. Opportunity #DE-FOA-0003612.",
+      "prize": "Federal grant",
+      "deadline": "2027-09-30",
+      "deadlineLabel": "2027-09-30",
+      "type": "grant",
+      "loc": [
+        "national"
+      ],
+      "sector": [
+        "ai"
+      ],
+      "url": "https://www.grants.gov/search-results-detail/361526",
       "country": "United States",
       "addedDate": "2026-12-16",
       "source": "grantsgov",
@@ -1836,27 +1918,6 @@
       "source": "manual"
     },
     {
-      "id": 804709,
-      "name": "Silicon Valley Buildathon",
-      "desc": "Global hackathon open worldwide.",
-      "prize": "$500 in prizes",
-      "deadline": "rolling",
-      "deadlineLabel": "Rolling / Open",
-      "type": "hackathon",
-      "loc": [
-        "global"
-      ],
-      "sector": [
-        "general"
-      ],
-      "url": "https://silicon-valley-buildathon.devpost.com/",
-      "country": "Global",
-      "addedDate": "2026-12-16",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-16"
-    },
-    {
       "id": 189613,
       "name": "Meltdown Hacks",
       "desc": "Global hackathon open worldwide.",
@@ -2025,8 +2086,8 @@
       "checkedAt": "2026-12-16"
     },
     {
-      "id": 368011,
-      "name": "Computational Science Challenge",
+      "id": 493978,
+      "name": "Future Materials",
       "desc": "Global hackathon open worldwide.",
       "prize": "Open prizes",
       "deadline": "rolling",
@@ -2038,7 +2099,7 @@
       "sector": [
         "general"
       ],
-      "url": "https://computational-science.devpost.com/",
+      "url": "https://future-materials.devpost.com/",
       "country": "Global",
       "addedDate": "2026-12-16",
       "source": "devpost",
@@ -2067,8 +2128,8 @@
       "checkedAt": "2026-12-16"
     },
     {
-      "id": 493978,
-      "name": "Future Materials",
+      "id": 368011,
+      "name": "Computational Science Challenge",
       "desc": "Global hackathon open worldwide.",
       "prize": "Open prizes",
       "deadline": "rolling",
@@ -2080,7 +2141,7 @@
       "sector": [
         "general"
       ],
-      "url": "https://future-materials.devpost.com/",
+      "url": "https://computational-science.devpost.com/",
       "country": "Global",
       "addedDate": "2026-12-16",
       "source": "devpost",
@@ -3266,41 +3327,20 @@
       "checkedAt": "2026-12-16"
     },
     {
-      "id": 894561,
-      "name": "10 Fellowship Opportunities Currently Open – December 14, 2026",
-      "desc": "1. Govern for America Fellowship 2027 (Paid)The Govern for America Fellowship is a two-year paid opportunity for recent graduates to serve in high-impact roles in state and local governments across the United States. Fellows work at the intersection of policy and practice on strategic priorities and innovative public-service projects while receiving structured professional development, coaching, [...]",
+      "id": 489553,
+      "name": "How to Build a Reusable Grant Application Document Library",
+      "desc": "Build a grant application document library with a practical folder structure, document owners, version control, review dates and a repeatable submission workflow. The post How to Build a Reusable Grant Application Document Library appeared first on GrantsDatabase .",
       "prize": "See listing",
       "deadline": "rolling",
       "deadlineLabel": "Rolling / Open",
-      "type": "fellowship",
-      "loc": [
-        "national"
-      ],
-      "sector": [
-        "general"
-      ],
-      "url": "https://opportunitydesk.org/2026/12/14/10-fellowship-opportunities-currently-open-december-14-2026/",
-      "country": "United States",
-      "addedDate": "2026-12-16",
-      "source": "rss",
-      "verified": false,
-      "checkedAt": "2026-12-16"
-    },
-    {
-      "id": 357571,
-      "name": "How to Craft a Compelling Scholarship Application Story",
-      "desc": "A successful scholarship application goes beyond academic excellence and impressive achievements. It is about telling a compelling story that connects your experiences, aspirations and potential to the vision of the scholarship provider. Establish Your WhyBegin by identifying the experiences that have shaped your ambitions. What problem are you passionate about solving? What personal or professional [...]",
-      "prize": "See listing",
-      "deadline": "rolling",
-      "deadlineLabel": "Rolling / Open",
-      "type": "scholarship",
+      "type": "grant",
       "loc": [
         "global"
       ],
       "sector": [
         "general"
       ],
-      "url": "https://opportunitydesk.org/2026/12/14/how-to-craft-a-compelling-scholarship-application-story/",
+      "url": "https://grantsdatabase.org/2026/12/16/grant-application-document-library/",
       "country": "Global",
       "addedDate": "2026-12-16",
       "source": "rss",

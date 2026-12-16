@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T03:25:35.638557+00:00",
+  "updated": "2026-12-16T18:37:21.208827+00:00",
   "count": 120,
   "verifiedCount": 120,
   "policy": "verified-only · persistent",
@@ -479,6 +479,22 @@
       "liveAPI": true
     },
     {
+      "title": "Codeforces Round 1142 (Div. 2)",
+      "type": "Competition",
+      "country": "Global",
+      "org": "Codeforces",
+      "amt": "Rating + recognition",
+      "deadline": "2026-12-22",
+      "elig": "Open — see official listing",
+      "link": "https://codeforces.com/contest/2303",
+      "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
+      "img": "",
+      "source": "codeforces",
+      "verified": true,
+      "checkedAt": "2026-12-16",
+      "liveAPI": true
+    },
+    {
       "title": "Inceptrix 3.0",
       "type": "Hackathon",
       "country": "Global",
@@ -492,6 +508,22 @@
       "source": "devpost",
       "verified": true,
       "checkedAt": "2026-12-02",
+      "liveAPI": true
+    },
+    {
+      "title": "Codeforces Round 1143 (Div. 3)",
+      "type": "Competition",
+      "country": "Global",
+      "org": "Codeforces",
+      "amt": "Rating + recognition",
+      "deadline": "2026-12-24",
+      "elig": "Open — see official listing",
+      "link": "https://codeforces.com/contest/2305",
+      "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
+      "img": "",
+      "source": "codeforces",
+      "verified": true,
+      "checkedAt": "2026-12-16",
       "liveAPI": true
     },
     {
@@ -540,6 +572,22 @@
       "source": "devpost",
       "verified": true,
       "checkedAt": "2026-12-02",
+      "liveAPI": true
+    },
+    {
+      "title": "Codeforces Round 1144 (Div. 2)",
+      "type": "Competition",
+      "country": "Global",
+      "org": "Codeforces",
+      "amt": "Rating + recognition",
+      "deadline": "2026-12-26",
+      "elig": "Open — see official listing",
+      "link": "https://codeforces.com/contest/2300",
+      "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
+      "img": "",
+      "source": "codeforces",
+      "verified": true,
+      "checkedAt": "2026-12-16",
       "liveAPI": true
     },
     {
@@ -703,6 +751,22 @@
       "liveAPI": true
     },
     {
+      "title": "Syntax Summit",
+      "type": "Hackathon",
+      "country": "Global",
+      "org": "Student Organization",
+      "amt": "Open prizes",
+      "deadline": "2027-01-14",
+      "elig": "Open — see official listing",
+      "link": "https://syntax-summit.devpost.com/",
+      "desc": "Global hackathon open worldwide.",
+      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/929/208/datas/medium_square.png",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-16",
+      "liveAPI": true
+    },
+    {
       "title": "NOI: PROSPECT Program: Providing Opportunities for Specialized Education in Critical Technologies",
       "type": "Grant",
       "country": "United States",
@@ -716,6 +780,22 @@
       "source": "grantsgov",
       "verified": true,
       "checkedAt": "2026-08-08",
+      "liveAPI": true
+    },
+    {
+      "title": "Code for Humanity",
+      "type": "Hackathon",
+      "country": "Global",
+      "org": "nill",
+      "amt": "Open prizes",
+      "deadline": "2027-01-15",
+      "elig": "Open — see official listing",
+      "link": "https://code-for-humanity.devpost.com/",
+      "desc": "Global hackathon open worldwide.",
+      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/909/585/datas/medium_square.png",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-16",
       "liveAPI": true
     },
     {
@@ -1852,86 +1932,6 @@
       "source": "devpost",
       "verified": true,
       "checkedAt": "2026-12-11",
-      "liveAPI": true
-    },
-    {
-      "title": "AI for the next billion",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "Netronix",
-      "amt": "Open prizes",
-      "deadline": null,
-      "elig": "Open — see official listing",
-      "link": "https://ai-for-the-next-billion.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/145/371/datas/medium_square.png",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-12",
-      "liveAPI": true
-    },
-    {
-      "title": "Dev Winter of Creativity",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "Hackspire AI",
-      "amt": "Open prizes",
-      "deadline": null,
-      "elig": "Open — see official listing",
-      "link": "https://devwoc.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/064/459/datas/medium_square.png",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-12",
-      "liveAPI": true
-    },
-    {
-      "title": "bitsxlaMarató 2026",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "Hackers@UPC",
-      "amt": "$400 in prizes",
-      "deadline": null,
-      "elig": "Open — see official listing",
-      "link": "https://bitsxlamarato-2026.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/045/968/datas/medium_square.png",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-12",
-      "liveAPI": true
-    },
-    {
-      "title": "Ryze Hacks 2026",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "ryze",
-      "amt": "$3,260 in prizes",
-      "deadline": null,
-      "elig": "Open — see official listing",
-      "link": "https://ryzehacks.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/975/028/datas/medium_square.png",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-15",
-      "liveAPI": true
-    },
-    {
-      "title": "FRONTIER//26",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "LoveHack",
-      "amt": "Open prizes",
-      "deadline": null,
-      "elig": "Open — see official listing",
-      "link": "https://frontier26.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/855/318/datas/medium_square.jpg",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-15",
       "liveAPI": true
     }
   ]
