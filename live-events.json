@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:37:21.208827+00:00",
+  "updated": "2026-12-17T14:50:12.507526+00:00",
   "count": 120,
   "verifiedCount": 120,
   "policy": "verified-only · persistent",
@@ -8,44 +8,12 @@
     "Challenge.gov: 0",
     "HeroX: 0",
     "Grants.gov: 80",
-    "Codeforces: 7",
+    "Codeforces: 9",
     "Curated: 10",
     "RSS: 13",
     "Search: 0"
   ],
   "opportunities": [
-    {
-      "title": "SafeSpace Hacks - Judges Needed",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "SafeSpace",
-      "amt": "$280 in prizes",
-      "deadline": "2026-12-09",
-      "elig": "Open — see official listing",
-      "link": "https://safespace-hacks.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/602/787/datas/medium_square.png",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-11-30",
-      "liveAPI": true
-    },
-    {
-      "title": "Build Your First AI App",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "Yasir Insights",
-      "amt": "Open prizes",
-      "deadline": "2026-12-09",
-      "elig": "Open — see official listing",
-      "link": "https://build-your-first-ai-app.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/723/285/datas/medium_square.png",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-05",
-      "liveAPI": true
-    },
     {
       "title": "Peninsula Innovation Hackathon",
       "type": "Hackathon",
@@ -671,6 +639,22 @@
       "liveAPI": true
     },
     {
+      "title": "Hello 2027",
+      "type": "Competition",
+      "country": "Global",
+      "org": "Codeforces",
+      "amt": "Rating + recognition",
+      "deadline": "2027-01-05",
+      "elig": "Open — see official listing",
+      "link": "https://codeforces.com/contest/2306",
+      "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
+      "img": "",
+      "source": "codeforces",
+      "verified": true,
+      "checkedAt": "2026-12-17",
+      "liveAPI": true
+    },
+    {
       "title": "AI in Finance: Investing & Financial Decisions",
       "type": "Hackathon",
       "country": "Global",
@@ -796,6 +780,22 @@
       "source": "devpost",
       "verified": true,
       "checkedAt": "2026-12-16",
+      "liveAPI": true
+    },
+    {
+      "title": "Syntax Hacks 2026",
+      "type": "Hackathon",
+      "country": "Global",
+      "org": "Syntax Hacks Team",
+      "amt": "$9,420 in prizes",
+      "deadline": "2027-01-17",
+      "elig": "Open — see official listing",
+      "link": "https://syntax-hacks-2026.devpost.com/",
+      "desc": "Global hackathon open worldwide.",
+      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/854/379/datas/medium_square.png",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-17",
       "liveAPI": true
     },
     {
