@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T14:39:16.430834+00:00",
+  "updated": "2026-12-19T13:48:25.066967+00:00",
   "count": 120,
   "verifiedCount": 120,
   "policy": "verified-only · persistent",
@@ -14,54 +14,6 @@
     "Search: 0"
   ],
   "opportunities": [
-    {
-      "title": "AWS MSP AI Hackathon",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "AWS",
-      "amt": "$64,000 in prizes",
-      "deadline": "2026-12-11",
-      "elig": "Open — see official listing",
-      "link": "https://aws-agentic-msp.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/715/013/datas/medium_square.png",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-11-03",
-      "liveAPI": true
-    },
-    {
-      "title": "Relate by Neo4j Hackathon",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "Neo4j",
-      "amt": "Open prizes",
-      "deadline": "2026-12-11",
-      "elig": "Open — see official listing",
-      "link": "https://relate.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/838/437/datas/medium_square.png",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-11-17",
-      "liveAPI": true
-    },
-    {
-      "title": "Codeforces Round (Div. 3)",
-      "type": "Competition",
-      "country": "Global",
-      "org": "Codeforces",
-      "amt": "Rating + recognition",
-      "deadline": "2026-12-11",
-      "elig": "Open — see official listing",
-      "link": "https://codeforces.com/contest/2295",
-      "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
-      "img": "",
-      "source": "codeforces",
-      "verified": true,
-      "checkedAt": "2026-12-06",
-      "liveAPI": true
-    },
     {
       "title": "STEM For Tomorrow",
       "type": "Hackathon",
@@ -591,6 +543,22 @@
       "liveAPI": true
     },
     {
+      "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
+      "type": "Hackathon",
+      "country": "Global",
+      "org": "CodeTheCure",
+      "amt": "Open prizes",
+      "deadline": "2027-01-06",
+      "elig": "Open — see official listing",
+      "link": "https://codethecure-winter-hackathon.devpost.com/",
+      "desc": "Global hackathon open worldwide.",
+      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/968/264/datas/medium_square.png",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-19",
+      "liveAPI": true
+    },
+    {
       "title": "AI in Finance: Investing & Financial Decisions",
       "type": "Hackathon",
       "country": "Global",
@@ -732,6 +700,22 @@
       "source": "devpost",
       "verified": true,
       "checkedAt": "2026-12-17",
+      "liveAPI": true
+    },
+    {
+      "title": "EARLY STAGE INNOVATIONS SMALLSAT TECHNOLOGY PARTNERSHIPS (ESI26-STP)",
+      "type": "Grant",
+      "country": "United States",
+      "org": "NASA Headquarters",
+      "amt": "Federal grant",
+      "deadline": "2027-01-19",
+      "elig": "Open — see official listing",
+      "link": "https://www.grants.gov/search-results-detail/364455",
+      "desc": "US federal grant from NASA-HQ. Opportunity #NNH26ZTR001N-26ESI-B8.",
+      "img": "",
+      "source": "grantsgov",
+      "verified": true,
+      "checkedAt": "2026-12-19",
       "liveAPI": true
     },
     {
@@ -1932,6 +1916,22 @@
       "source": "devpost",
       "verified": true,
       "checkedAt": "2026-12-18",
+      "liveAPI": true
+    },
+    {
+      "title": "OVO Hack 48",
+      "type": "Hackathon",
+      "country": "Global",
+      "org": "Ovo Talent",
+      "amt": "Open prizes",
+      "deadline": null,
+      "elig": "Open — see official listing",
+      "link": "https://ovo-hack-48.devpost.com/",
+      "desc": "Global hackathon open worldwide.",
+      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/901/622/datas/medium_square.png",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-19",
       "liveAPI": true
     }
   ]
