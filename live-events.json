@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T15:27:47.551323+00:00",
+  "updated": "2026-12-24T15:22:03.406275+00:00",
   "count": 120,
   "verifiedCount": 120,
   "policy": "verified-only · persistent",
@@ -8,44 +8,12 @@
     "Challenge.gov: 0",
     "HeroX: 0",
     "Grants.gov: 80",
-    "Codeforces: 5",
+    "Codeforces: 4",
     "Curated: 10",
-    "RSS: 12",
+    "RSS: 13",
     "Search: 0"
   ],
   "opportunities": [
-    {
-      "title": "UGREEN Hackathon 2026 on AI NAS",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "UGREEN",
-      "amt": "$46,000 in prizes",
-      "deadline": "2026-12-16",
-      "elig": "Open — see official listing",
-      "link": "https://ugreenhackathon.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/624/690/datas/medium_square.png",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-08",
-      "liveAPI": true
-    },
-    {
-      "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "ML Empowerment Foundation",
-      "amt": "Open prizes",
-      "deadline": "2026-12-16",
-      "elig": "Open — see official listing",
-      "link": "https://ml-build-challenge-4.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/767/299/datas/medium_square.png",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-11",
-      "liveAPI": true
-    },
     {
       "title": "The Genesis Mission: Transforming Science and Energy with AI",
       "type": "Grant",
@@ -1932,6 +1900,38 @@
       "source": "devpost",
       "verified": true,
       "checkedAt": "2026-12-23",
+      "liveAPI": true
+    },
+    {
+      "title": "Christmas Build Cafe – Kiro Build Challenge",
+      "type": "Hackathon",
+      "country": "Global",
+      "org": "AWS Student Builder Group – Makerere",
+      "amt": "Open prizes",
+      "deadline": null,
+      "elig": "Open — see official listing",
+      "link": "https://christmas-build-cafe-kiro.devpost.com/",
+      "desc": "Global hackathon open worldwide.",
+      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/228/183/datas/medium_square.png",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-24",
+      "liveAPI": true
+    },
+    {
+      "title": "GenomeX: Decoding the Blueprint of Life",
+      "type": "Hackathon",
+      "country": "Global",
+      "org": "GlobalInnovationLeague",
+      "amt": "Open prizes",
+      "deadline": null,
+      "elig": "Open — see official listing",
+      "link": "https://genomex.devpost.com/",
+      "desc": "Global hackathon open worldwide.",
+      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/100/345/datas/medium_square.png",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-24",
       "liveAPI": true
     }
   ]
