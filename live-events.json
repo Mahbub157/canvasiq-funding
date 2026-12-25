@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T15:22:03.406275+00:00",
+  "updated": "2026-12-25T15:26:11.456409+00:00",
   "count": 120,
   "verifiedCount": 120,
   "policy": "verified-only · persistent",
@@ -10,26 +10,10 @@
     "Grants.gov: 80",
     "Codeforces: 4",
     "Curated: 10",
-    "RSS: 13",
+    "RSS: 15",
     "Search: 0"
   ],
   "opportunities": [
-    {
-      "title": "The Genesis Mission: Transforming Science and Energy with AI",
-      "type": "Grant",
-      "country": "United States",
-      "org": "Office of Science",
-      "amt": "Federal grant",
-      "deadline": "2026-12-17",
-      "elig": "Open — see official listing",
-      "link": "https://www.grants.gov/search-results-detail/361526",
-      "desc": "US federal grant from PAMS-SC. Opportunity #DE-FOA-0003612.",
-      "img": "",
-      "source": "grantsgov",
-      "verified": true,
-      "checkedAt": "2026-06-10",
-      "liveAPI": true
-    },
     {
       "title": "AI Agents for Founders Challenge — HETIC 2026",
       "type": "Hackathon",
@@ -559,6 +543,22 @@
       "liveAPI": true
     },
     {
+      "title": "12 days of AI",
+      "type": "Hackathon",
+      "country": "Global",
+      "org": "Westwood AI Club",
+      "amt": "Open prizes",
+      "deadline": "2027-01-14",
+      "elig": "Open — see official listing",
+      "link": "https://12-days-of-ai.devpost.com/",
+      "desc": "Global hackathon open worldwide.",
+      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/062/007/datas/medium_square.png",
+      "source": "devpost",
+      "verified": true,
+      "checkedAt": "2026-12-25",
+      "liveAPI": true
+    },
+    {
       "title": "NOI: PROSPECT Program: Providing Opportunities for Specialized Education in Critical Technologies",
       "type": "Grant",
       "country": "United States",
@@ -956,6 +956,22 @@
       "source": "grantsgov",
       "verified": true,
       "checkedAt": "2026-09-14",
+      "liveAPI": true
+    },
+    {
+      "title": "The Genesis Mission: Transforming Science and Energy with AI",
+      "type": "Grant",
+      "country": "United States",
+      "org": "Office of Science",
+      "amt": "Federal grant",
+      "deadline": "2027-09-30",
+      "elig": "Open — see official listing",
+      "link": "https://www.grants.gov/search-results-detail/361526",
+      "desc": "US federal grant from PAMS-SC. Opportunity #DE-FOA-0003612.",
+      "img": "",
+      "source": "grantsgov",
+      "verified": true,
+      "checkedAt": "2026-12-25",
       "liveAPI": true
     },
     {
@@ -1913,22 +1929,6 @@
       "link": "https://christmas-build-cafe-kiro.devpost.com/",
       "desc": "Global hackathon open worldwide.",
       "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/228/183/datas/medium_square.png",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-12-24",
-      "liveAPI": true
-    },
-    {
-      "title": "GenomeX: Decoding the Blueprint of Life",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "GlobalInnovationLeague",
-      "amt": "Open prizes",
-      "deadline": null,
-      "elig": "Open — see official listing",
-      "link": "https://genomex.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/100/345/datas/medium_square.png",
       "source": "devpost",
       "verified": true,
       "checkedAt": "2026-12-24",
