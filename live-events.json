@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T18:28:57.110138+00:00",
+  "updated": "2026-12-29T16:10:39.202055+00:00",
   "count": 120,
   "verifiedCount": 120,
   "policy": "verified-only · persistent",
@@ -10,26 +10,10 @@
     "Grants.gov: 80",
     "Codeforces: 3",
     "Curated: 10",
-    "RSS: 16",
+    "RSS: 13",
     "Search: 0"
   ],
   "opportunities": [
-    {
-      "title": "Arbiter Hacks V1",
-      "type": "Hackathon",
-      "country": "Global",
-      "org": "Arbiter",
-      "amt": "$7,800 in prizes",
-      "deadline": "2026-12-21",
-      "elig": "Open — see official listing",
-      "link": "https://arbiter-hacks-v1.devpost.com/",
-      "desc": "Global hackathon open worldwide.",
-      "img": "//d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/995/823/datas/medium_square.jpg",
-      "source": "devpost",
-      "verified": true,
-      "checkedAt": "2026-11-01",
-      "liveAPI": true
-    },
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "type": "Hackathon",
@@ -492,6 +476,22 @@
       "source": "devpost",
       "verified": true,
       "checkedAt": "2026-12-23",
+      "liveAPI": true
+    },
+    {
+      "title": "Educational Codeforces Round 198 (Rated for Div. 2)",
+      "type": "Competition",
+      "country": "Global",
+      "org": "Codeforces",
+      "amt": "Rating + recognition",
+      "deadline": "2027-01-12",
+      "elig": "Open — see official listing",
+      "link": "https://codeforces.com/contest/2308",
+      "desc": "Competitive programming contest on Codeforces, open to everyone. Great for students sharpening problem-solving and global ranking.",
+      "img": "",
+      "source": "codeforces",
+      "verified": true,
+      "checkedAt": "2026-12-29",
       "liveAPI": true
     },
     {
